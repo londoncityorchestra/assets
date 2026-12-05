@@ -17,15 +17,16 @@ Rebuild from the master spreadsheet with `Scripts/build_website_export.py` then 
 ## Collections to create in Wix CMS
 
 Create them in this order (references need the target collection to exist). Use exactly these field keys.
-Fields not marked are Text. Set every collection's read permission to "Anyone".
+The primary field (key `title`, label it "Slug") holds the slug, e.g. `2019-06-22-d-day-commemoration-concert`
+or `thomas-payne`; the display name is in `name`. Fields not marked are Text. Set every collection's read permission to "Anyone".
 
-**Venues**: `title` (primary), `slug`, `postcode`
+**Venues**: `title` (primary, slug), `name`, `postcode`
 
-**Conductors**: `title` (primary), `slug`
+**Conductors**: `title` (primary, slug), `name`
 
-**Composers**: `title` (primary), `slug`, `surname`
+**Composers**: `title` (primary, slug), `name`, `surname`
 
-**Concerts**: `title` (primary), `slug`, `number` (Number), `date` (Date and time), `dateLabel`, `status`
+**Concerts**: `title` (primary, slug), `name`, `number` (Number), `date` (Date and time), `dateLabel`, `status`
 (Past / Upcoming / Cancelled), `soloists`, `programme` (one piece per line, for quick display), `notes`,
 `venueText`, `conductorText`, `poster` (Image), `programmePdf` (Document),
 `venues` (Multiple items reference → Venues), `conductors` (Multiple items reference → Conductors),
@@ -44,7 +45,7 @@ Fields not marked are Text. Set every collection's read permission to "Anyone".
 
 ## Pages
 
-- Concert page: dynamic item page on Concerts, URL `/concerts/{slug}`. Poster, details, a repeater of
+- Concert page: dynamic item page on Concerts, URL `/concerts/{title}` (the slug). Poster, details, a repeater of
   Pieces filtered by this concert and sorted by order, and a "Programme (PDF)" button.
-- Optional: conductor and composer pages (`/conductors/{slug}`, `/composers/{slug}`) listing their pieces
+- Optional: conductor and composer pages (`/conductors/{title}`, `/composers/{title}`) listing their pieces
   and concerts, and a concert list page sorted by date, newest first.

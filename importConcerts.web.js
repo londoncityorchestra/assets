@@ -24,15 +24,16 @@ async function all(collection) {
   return items;
 }
 
+// The primary field (key "title") holds the slug; the display name goes in "name".
 // Make sure every venue / conductor / composer exists; return slug -> _id
 async function ensure(collection, rows) {
   const existing = await all(collection);
-  const ids = Object.fromEntries(existing.map((i) => [i.slug, i._id]));
-  const missing = rows.filter((r) => !ids[r.slug]);
+  const ids = Object.fromEntries(existing.map((i) => [i.title, i._id]));
+  const missing = rows.filter((r) => !ids[r.slug]).map(({ slug, title, ...rest }) => ({ title: slug, name: title, ...rest }));
   if (missing.length) {
     const res = await wixData.bulkInsert(collection, missing, OPTS);
     if (res.errors && res.errors.length) throw new Error(`${collection}: ${res.errors[0].message}`);
-    (await all(collection)).forEach((i) => { ids[i.slug] = i._id; });
+    (await all(collection)).forEach((i) => { ids[i.title] = i._id; });
   }
   return ids;
 }
@@ -47,7 +48,7 @@ async function media(folder, file, mimeType, mediaType) {
 
 async function importConcert(c, pieces, ids) {
   const item = {
-    title: c.title, slug: c.slug, number: c.number === '' ? null : Number(c.number),
+    title: c.slug, name: c.title, number: c.number === '' ? null : Number(c.number),
     date: new Date(c.date + 'T19:30:00Z'), dateLabel: c.dateLabel, status: c.status,
     soloists: c.soloists, programme: c.programme, notes: c.notes,
     venueText: c.venueText, conductorText: c.conductorText, importDone: false,
@@ -79,7 +80,7 @@ export const importBatch = webMethod(Permissions.Admin, async () => {
   };
   // concerts already done / half done
   const existing = await all('Concerts');
-  const done = new Set(existing.filter((i) => i.importDone).map((i) => i.slug));
+  const done = new Set(existing.filter((i) => i.importDone).map((i) => i.title));
   for (const half of existing.filter((i) => !i.importDone)) {
     const ps = await wixData.query('Pieces').eq('concert', half._id).limit(1000).find(OPTS);
     if (ps.items.length) await wixData.bulkRemove('Pieces', ps.items.map((p) => p._id), OPTS);
