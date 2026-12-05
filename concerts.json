@@ -1,0 +1,2805 @@
+[
+ {
+  "number": 1,
+  "folder": "01",
+  "date": "2013-04-20",
+  "dateLabel": "Saturday 20 April 2013",
+  "title": "Beethoven Violin Concerto & Mozart 40",
+  "slug": "2013-04-20-beethoven-violin-concerto-mozart-40",
+  "status": "Past",
+  "venue": "National Musicians' Church (St Sepulchre-without-Newgate), Holborn Viaduct",
+  "conductors": "Peter Thomas",
+  "soloists": "Nazrin Rashidova (violin)",
+  "programme": "Gabriel Fauré: Pavane, Op. 50\nLudwig van Beethoven: Violin Concerto in D major, Op. 61\nMaurice Ravel: Pavane pour une infante défunte\nWolfgang Amadeus Mozart: Symphony No. 40 in G minor, K. 550",
+  "notes": "",
+  "posterSource": "2013-01-mozart-40-poster.jpeg",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "composer": "Gabriel Fauré",
+    "work": "Pavane, Op. 50",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ludwig van Beethoven",
+    "work": "Violin Concerto in D major, Op. 61",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Maurice Ravel",
+    "work": "Pavane pour une infante défunte",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "work": "Symphony No. 40 in G minor, K. 550",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   640,
+   252
+  ],
+  "posterFile": "posters/2013-04-20.jpg"
+ },
+ {
+  "number": 2,
+  "folder": "02",
+  "date": "2013-11-30",
+  "dateLabel": "Saturday 30 November 2013",
+  "title": "Saint-Saëns Cello Concerto & Haydn 104",
+  "slug": "2013-11-30-saint-saens-cello-concerto-haydn-104",
+  "status": "Past",
+  "venue": "Holy Trinity, Prince Consort Road",
+  "conductors": "Pablo Urbina",
+  "soloists": "Zoé Saubat (cello)",
+  "programme": "Charles Gounod: Petite Symphonie\nCamille Saint-Saëns: Cello Concerto No. 1 in A minor, Op. 33\nEdvard Grieg: Two Elegiac Melodies, Op. 34\nJoseph Haydn: Symphony No. 104 in D major, \"London\"",
+  "notes": "",
+  "posterSource": "2013-02-haydn-104-poster.jpg",
+  "programmeSource": "2013-02-haydn-104-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Charles Gounod",
+    "work": "Petite Symphonie",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Camille Saint-Saëns",
+    "work": "Cello Concerto No. 1 in A minor, Op. 33",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Edvard Grieg",
+    "work": "Two Elegiac Melodies, Op. 34",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Joseph Haydn",
+    "work": "Symphony No. 104 in D major, \"London\"",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2013-11-30.jpg",
+  "programmeFile": "programmes/2013-11-30-programme.pdf"
+ },
+ {
+  "number": 3,
+  "folder": "03",
+  "date": "2014-03-29",
+  "dateLabel": "Saturday 29 March 2014",
+  "title": "Spring Concert",
+  "slug": "2014-03-29-spring-concert",
+  "status": "Past",
+  "venue": "Holy Trinity, Prince Consort Road",
+  "conductors": "Pablo Urbina",
+  "soloists": "Alicia García (viola), Adrian Somogyi (clarinet)",
+  "programme": "Ludwig van Beethoven: Coriolan Overture, Op. 62\nMax Bruch: Double Concerto for Clarinet and Viola in E minor, Op. 88\nMaurice Ravel: Le Tombeau de Couperin\nSergei Prokofiev: Symphony No. 1 in D major, \"Classical\", Op. 25",
+  "notes": "",
+  "posterSource": "2014-03-spring-concert-poster.jpg",
+  "programmeSource": "2014-03-spring-concert-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Ludwig van Beethoven",
+    "work": "Coriolan Overture, Op. 62",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Max Bruch",
+    "work": "Double Concerto for Clarinet and Viola in E minor, Op. 88",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Maurice Ravel",
+    "work": "Le Tombeau de Couperin",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Sergei Prokofiev",
+    "work": "Symphony No. 1 in D major, \"Classical\", Op. 25",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1124,
+   1600
+  ],
+  "posterFile": "posters/2014-03-29.jpg",
+  "programmeFile": "programmes/2014-03-29-programme.pdf"
+ },
+ {
+  "number": 4,
+  "folder": "04",
+  "date": "2014-07-06",
+  "dateLabel": "Sunday 6 July 2014",
+  "title": "Fundraiser for Body & Soul",
+  "slug": "2014-07-06-fundraiser-for-body-soul",
+  "status": "Past",
+  "venue": "National Musicians' Church (St Sepulchre-without-Newgate), Holborn Viaduct",
+  "conductors": "Pablo Urbina",
+  "soloists": "",
+  "programme": "Felix Mendelssohn: The Hebrides Overture, Op. 26\nJohannes Brahms: Hungarian Dances (selection)\nFelix Mendelssohn: Symphony No. 4 in A major, \"Italian\", Op. 90",
+  "notes": "",
+  "posterSource": "2014-04-fundraiser-for-body-and-soul-poster.png",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "composer": "Felix Mendelssohn",
+    "work": "The Hebrides Overture, Op. 26",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Johannes Brahms",
+    "work": "Hungarian Dances (selection)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Felix Mendelssohn",
+    "work": "Symphony No. 4 in A major, \"Italian\", Op. 90",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   449,
+   638
+  ],
+  "posterFile": "posters/2014-07-06.jpg"
+ },
+ {
+  "number": 5,
+  "folder": "05",
+  "date": "2014-11-30",
+  "dateLabel": "Sunday 30 November 2014",
+  "title": "Autumn Concert",
+  "slug": "2014-11-30-autumn-concert",
+  "status": "Past",
+  "venue": "National Musicians' Church (St Sepulchre-without-Newgate), Holborn Viaduct",
+  "conductors": "Pablo Urbina",
+  "soloists": "Pierre Frapier (violin)",
+  "programme": "Antonín Dvořák: Legends, Op. 59, Nos. 1 to 3\nCamille Saint-Saëns: Introduction and Rondo Capriccioso, Op. 28\nLudwig van Beethoven: Symphony No. 8 in F major, Op. 93",
+  "notes": "",
+  "posterSource": "2014-05-autumn-concert-poster.jpg",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "composer": "Antonín Dvořák",
+    "work": "Legends, Op. 59, Nos. 1 to 3",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Camille Saint-Saëns",
+    "work": "Introduction and Rondo Capriccioso, Op. 28",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ludwig van Beethoven",
+    "work": "Symphony No. 8 in F major, Op. 93",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1600,
+   1078
+  ],
+  "posterFile": "posters/2014-11-30.jpg"
+ },
+ {
+  "number": 6,
+  "folder": "06",
+  "date": "2015-03-29",
+  "dateLabel": "Sunday 29 March 2015",
+  "title": "From Russia with Love",
+  "slug": "2015-03-29-from-russia-with-love",
+  "status": "Past",
+  "venue": "National Musicians' Church (St Sepulchre-without-Newgate), Holborn Viaduct",
+  "conductors": "Pablo Urbina",
+  "soloists": "Pieces of Eight (choral octet)",
+  "programme": "Alexander Borodin: Polovtsian Dances (from Prince Igor)\nPyotr Ilyich Tchaikovsky: Waltz and Polonaise from Eugene Onegin\nAlexander Borodin: Symphony No. 2 in B minor",
+  "notes": "",
+  "posterSource": "2015-06-from-russia-with-love-poster.jpg",
+  "programmeSource": "2015-06-from-russia-with-love-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Alexander Borodin",
+    "work": "Polovtsian Dances (from Prince Igor)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Waltz and Polonaise from Eugene Onegin",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Alexander Borodin",
+    "work": "Symphony No. 2 in B minor",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1131,
+   1600
+  ],
+  "posterFile": "posters/2015-03-29.jpg",
+  "programmeFile": "programmes/2015-03-29-programme.pdf"
+ },
+ {
+  "number": 7,
+  "folder": "07",
+  "date": "2015-07-04",
+  "dateLabel": "Saturday 4 July 2015",
+  "title": "An American in London",
+  "slug": "2015-07-04-an-american-in-london",
+  "status": "Past",
+  "venue": "National Musicians' Church (St Sepulchre-without-Newgate), Holborn Viaduct",
+  "conductors": "Pablo Urbina",
+  "soloists": "Oliver Poole",
+  "programme": "Michael Kamen: Music from 101 Dalmatians\nAaron Copland: Variations on a Shaker Melody\nLeroy Anderson: Serenata\nGeorge Gershwin: Rhapsody in Blue\nEdward MacDowell: Woodland Sketches, Op. 51\nJohn Philip Sousa: The Liberty Bell (march)\nLeonard Bernstein: West Side Story",
+  "notes": "",
+  "posterSource": "2015-07-an-american-in-london-poster.jpg",
+  "programmeSource": "2015-07-an-american-in-london-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Michael Kamen",
+    "work": "Music from 101 Dalmatians",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Aaron Copland",
+    "work": "Variations on a Shaker Melody",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leroy Anderson",
+    "work": "Serenata",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "George Gershwin",
+    "work": "Rhapsody in Blue",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Edward MacDowell",
+    "work": "Woodland Sketches, Op. 51",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "John Philip Sousa",
+    "work": "The Liberty Bell (march)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leonard Bernstein",
+    "work": "West Side Story",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1131,
+   1600
+  ],
+  "posterFile": "posters/2015-07-04.jpg",
+  "programmeFile": "programmes/2015-07-04-programme.pdf"
+ },
+ {
+  "number": 8,
+  "folder": "08",
+  "date": "2015-11-29",
+  "dateLabel": "Sunday 29 November 2015",
+  "title": "A London Symphony",
+  "slug": "2015-11-29-a-london-symphony",
+  "status": "Past",
+  "venue": "St John's Waterloo",
+  "conductors": "Pablo Urbina",
+  "soloists": "Francisco Jimeno (violin)",
+  "programme": "Modest Mussorgsky: Night on Bald Mountain\nClaudia Montero: Concierto para violín y orquesta de cuerdas\nRalph Vaughan Williams: A London Symphony (Symphony No. 2)",
+  "notes": "",
+  "posterSource": "2015-08-a-london-symphony-poster.pdf",
+  "programmeSource": "2015-08-a-london-symphony-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Modest Mussorgsky",
+    "work": "Night on Bald Mountain",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Claudia Montero",
+    "work": "Concierto para violín y orquesta de cuerdas",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ralph Vaughan Williams",
+    "work": "A London Symphony (Symphony No. 2)",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1136,
+   1600
+  ],
+  "posterFile": "posters/2015-11-29.jpg",
+  "programmeFile": "programmes/2015-11-29-programme.pdf"
+ },
+ {
+  "number": 9,
+  "folder": "09",
+  "date": "2016-04-02",
+  "dateLabel": "Saturday 2 April 2016",
+  "title": "Symphonic Dances",
+  "slug": "2016-04-02-symphonic-dances",
+  "status": "Past",
+  "venue": "St John's Waterloo",
+  "conductors": "Pablo Urbina",
+  "soloists": "Aisha Syed Castro (violin)",
+  "programme": "Nikolai Rimsky-Korsakov: Capriccio espagnol, Op. 34\nPyotr Ilyich Tchaikovsky: Violin Concerto in D major, Op. 35\nSergei Rachmaninoff: Symphonic Dances, Op. 45",
+  "notes": "",
+  "posterSource": "2016-09-symphonic-dances-poster.pdf",
+  "programmeSource": "2016-09-symphonic-dances-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Nikolai Rimsky-Korsakov",
+    "work": "Capriccio espagnol, Op. 34",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Violin Concerto in D major, Op. 35",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Sergei Rachmaninoff",
+    "work": "Symphonic Dances, Op. 45",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2016-04-02.jpg",
+  "programmeFile": "programmes/2016-04-02-programme.pdf"
+ },
+ {
+  "number": 10,
+  "folder": "10",
+  "date": "2016-07-02",
+  "dateLabel": "Saturday 2 July 2016",
+  "title": "New World Symphony",
+  "slug": "2016-07-02-new-world-symphony",
+  "status": "Past",
+  "venue": "St John's Waterloo",
+  "conductors": "Pablo Urbina",
+  "soloists": "Gabriel Ureña (cello)",
+  "programme": "Amy Luyendijk: Paper Bird (UK première)\nAntonín Dvořák: Cello Concerto in B minor, Op. 104\nAntonín Dvořák: Symphony No. 9 in E minor, \"From the New World\", Op. 95",
+  "notes": "",
+  "posterSource": "2016-10-new-world-symphony-poster.pdf",
+  "programmeSource": "2016-10-new-world-symphony-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Amy Luyendijk",
+    "work": "Paper Bird",
+    "note": "UK première",
+    "half": null
+   },
+   {
+    "composer": "Antonín Dvořák",
+    "work": "Cello Concerto in B minor, Op. 104",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Antonín Dvořák",
+    "work": "Symphony No. 9 in E minor, \"From the New World\", Op. 95",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2016-07-02.jpg",
+  "programmeFile": "programmes/2016-07-02-programme.pdf"
+ },
+ {
+  "number": 11,
+  "folder": "11",
+  "date": "2016-11-26",
+  "dateLabel": "Saturday 26 November 2016",
+  "title": "The Planets",
+  "slug": "2016-11-26-the-planets",
+  "status": "Past",
+  "venue": "Holy Trinity, Sloane Street",
+  "conductors": "Pablo Urbina; Julian Williamson",
+  "soloists": "Camden Choir",
+  "programme": "Gustav Holst: The Planets, Op. 32 (cond. Pablo Urbina)\nDani Howard: MIA TErra (world premiere) (world première; cond. Pablo Urbina)\nRalph Vaughan Williams: Serenade to Music (cond. Julian Williamson)\nHubert Parry: Blest Pair of Sirens (cond. Julian Williamson)",
+  "notes": "",
+  "posterSource": "2016-11-the-planets-poster.pdf",
+  "programmeSource": "2016-11-the-planets-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Gustav Holst",
+    "work": "The Planets, Op. 32",
+    "note": "cond. Pablo Urbina",
+    "half": null
+   },
+   {
+    "composer": "Dani Howard",
+    "work": "MIA TErra (world premiere)",
+    "note": "world première; cond. Pablo Urbina",
+    "half": null
+   },
+   {
+    "composer": "Ralph Vaughan Williams",
+    "work": "Serenade to Music",
+    "note": "cond. Julian Williamson",
+    "half": null
+   },
+   {
+    "composer": "Hubert Parry",
+    "work": "Blest Pair of Sirens",
+    "note": "cond. Julian Williamson",
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2016-11-26.jpg",
+  "programmeFile": "programmes/2016-11-26-programme.pdf"
+ },
+ {
+  "number": 12,
+  "folder": "12",
+  "date": "2017-03-26",
+  "dateLabel": "Sunday 26 March 2017",
+  "title": "Sibelius 1",
+  "slug": "2017-03-26-sibelius-1",
+  "status": "Past",
+  "venue": "St John's Waterloo",
+  "conductors": "Pablo Urbina",
+  "soloists": "Izabela Musiał (bassoon)",
+  "programme": "Mily Balakirev: Overture on the Theme of a Spanish March\nCarl Maria von Weber: Bassoon Concerto in F major, Op. 75\nJean Sibelius: Symphony No. 1 in E minor, Op. 39",
+  "notes": "",
+  "posterSource": "2017-12-sibelius-1-poster.pdf",
+  "programmeSource": "2017-12-sibelius-1-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Mily Balakirev",
+    "work": "Overture on the Theme of a Spanish March",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Carl Maria von Weber",
+    "work": "Bassoon Concerto in F major, Op. 75",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Jean Sibelius",
+    "work": "Symphony No. 1 in E minor, Op. 39",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2017-03-26.jpg",
+  "programmeFile": "programmes/2017-03-26-programme.pdf"
+ },
+ {
+  "number": 13,
+  "folder": "13",
+  "date": "2017-06-17",
+  "dateLabel": "Saturday 17 June 2017",
+  "title": "Brahms 4",
+  "slug": "2017-06-17-brahms-4",
+  "status": "Past",
+  "venue": "Holy Trinity, Sloane Street",
+  "conductors": "Pablo Urbina; Philip Keller",
+  "soloists": "",
+  "programme": "Manuel de Falla: The Three-Cornered Hat Suite\nJoseph Horovitz: Sinfonietta\nHector Berlioz: March to the Scaffold (from Symphonie fantastique)\nJohannes Brahms: Symphony No. 4 in E minor, Op. 98",
+  "notes": "",
+  "posterSource": "2017-13-brahms-4-poster.pdf",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "composer": "Manuel de Falla",
+    "work": "The Three-Cornered Hat Suite",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Joseph Horovitz",
+    "work": "Sinfonietta",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Hector Berlioz",
+    "work": "March to the Scaffold (from Symphonie fantastique)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Johannes Brahms",
+    "work": "Symphony No. 4 in E minor, Op. 98",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2017-06-17.jpg"
+ },
+ {
+  "number": 14,
+  "folder": "14",
+  "date": "2017-11-19",
+  "dateLabel": "Sunday 19 November 2017",
+  "title": "Tchaikovsky 5",
+  "slug": "2017-11-19-tchaikovsky-5",
+  "status": "Past",
+  "venue": "Cecil Sharp House",
+  "conductors": "Pablo Urbina",
+  "soloists": "",
+  "programme": "Sergei Prokofiev: Romeo and Juliet, Suite No. 2\nPyotr Ilyich Tchaikovsky: Symphony No. 5 in E minor, Op. 64",
+  "notes": "",
+  "posterSource": "2017-14-tchaikovsky-5-poster.pdf",
+  "programmeSource": "2017-14-tchaikovsky-5-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Sergei Prokofiev",
+    "work": "Romeo and Juliet, Suite No. 2",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Symphony No. 5 in E minor, Op. 64",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2017-11-19.jpg",
+  "programmeFile": "programmes/2017-11-19-programme.pdf"
+ },
+ {
+  "number": 15,
+  "folder": "15",
+  "date": "2018-03-10",
+  "dateLabel": "Saturday 10 March 2018",
+  "title": "5th Anniversary Concert",
+  "slug": "2018-03-10-5th-anniversary-concert",
+  "status": "Past",
+  "venue": "Regent Hall, Oxford Street",
+  "conductors": "Philip Keller; Pablo Urbina",
+  "soloists": "",
+  "programme": "Gustav Mahler: Blumine\nLeonard Bernstein: Symphonic Dances from West Side Story\nClaude Debussy: Petite Suite\nPyotr Ilyich Tchaikovsky: 1812 Overture, Op. 49",
+  "notes": "",
+  "posterSource": "2018-15-5th-anniversary-concert-poster.pdf",
+  "programmeSource": "2018-15-5th-anniversary-concert-programme-cover.pdf",
+  "pieces": [
+   {
+    "composer": "Gustav Mahler",
+    "work": "Blumine",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leonard Bernstein",
+    "work": "Symphonic Dances from West Side Story",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Claude Debussy",
+    "work": "Petite Suite",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "1812 Overture, Op. 49",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2018-03-10.jpg",
+  "programmeFile": "programmes/2018-03-10-programme.pdf"
+ },
+ {
+  "number": 16,
+  "folder": "16",
+  "date": "2018-06-09",
+  "dateLabel": "Saturday 9 June 2018",
+  "title": "Shostakovich 5",
+  "slug": "2018-06-09-shostakovich-5",
+  "status": "Past",
+  "venue": "Regent Hall, Oxford Street",
+  "conductors": "Pablo Urbina",
+  "soloists": "Stephanie Bissell (clarinet)",
+  "programme": "Béla Bartók: Romanian Folk Dances, Sz. 68\nClaude Debussy: Fêtes (from Nocturnes) (arr. Benjamin Picard)\nClaude Debussy: Première Rhapsodie for clarinet and orchestra\nDmitri Shostakovich: Symphony No. 5 in D minor, Op. 47",
+  "notes": "",
+  "posterSource": "2018-16-shostakovich-5-poster.pdf",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "composer": "Béla Bartók",
+    "work": "Romanian Folk Dances, Sz. 68",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Claude Debussy",
+    "work": "Fêtes (from Nocturnes) (arr. Benjamin Picard)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Claude Debussy",
+    "work": "Première Rhapsodie for clarinet and orchestra",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Dmitri Shostakovich",
+    "work": "Symphony No. 5 in D minor, Op. 47",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2018-06-09.jpg"
+ },
+ {
+  "number": 17,
+  "folder": "17",
+  "date": "2018-07-14",
+  "dateLabel": "Saturday 14 July 2018",
+  "title": "An Afternoon of Film Music",
+  "slug": "2018-07-14-an-afternoon-of-film-music",
+  "status": "Past",
+  "venue": "St Botolph's-without-Aldersgate",
+  "conductors": "Dominic Harries",
+  "soloists": "",
+  "programme": "",
+  "notes": "Free informal concert for friends and families, 4pm. Programme of film music not documented.",
+  "posterSource": "2018-17-an-afternoon-of-film-music-poster.pdf",
+  "programmeSource": "",
+  "pieces": [],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2018-07-14.jpg"
+ },
+ {
+  "number": 18,
+  "folder": "18",
+  "date": "2018-10-20",
+  "dateLabel": "Saturday 20 October 2018",
+  "title": "Autumn Concert with Tenovus Cancer Care",
+  "slug": "2018-10-20-autumn-concert-with-tenovus-cancer-care",
+  "status": "Past",
+  "venue": "Christ Church, Turnham Green, Chiswick",
+  "conductors": "Pablo Urbina",
+  "soloists": "Tenovus Cancer Care choir",
+  "programme": "1: Elmer Bernstein (The Big Country (theme))\n2: John Williams (E.T. the Extra-Terrestrial)\n3: Ennio Morricone (Gabriel's Oboe (The Mission))\n4: Elmer Bernstein (The Magnificent Seven)\n5: Pyotr Ilyich Tchaikovsky (The Nutcracker Suite (selections))\n6: Klaus Badelt / Hans Zimmer (Pirates of the Caribbean)\n7: (songs) (You've Got a Friend; Make You Feel My Love; Higher and Higher)\n8: James Horner (Titanic)\n9: ABBA (Mamma Mia)\n10: (Tenovus) (Sing for Life)",
+  "notes": "",
+  "posterSource": "2018-18-autumn-concert-chiswick-poster.jpg",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "half": null,
+    "composer": "1",
+    "work": "Elmer Bernstein",
+    "note": "The Big Country (theme)"
+   },
+   {
+    "half": null,
+    "composer": "2",
+    "work": "John Williams",
+    "note": "E.T. the Extra-Terrestrial"
+   },
+   {
+    "half": null,
+    "composer": "3",
+    "work": "Ennio Morricone",
+    "note": "Gabriel's Oboe (The Mission)"
+   },
+   {
+    "half": null,
+    "composer": "4",
+    "work": "Elmer Bernstein",
+    "note": "The Magnificent Seven"
+   },
+   {
+    "half": null,
+    "composer": "5",
+    "work": "Pyotr Ilyich Tchaikovsky",
+    "note": "The Nutcracker Suite (selections)"
+   },
+   {
+    "half": null,
+    "composer": "6",
+    "work": "Klaus Badelt / Hans Zimmer",
+    "note": "Pirates of the Caribbean"
+   },
+   {
+    "half": null,
+    "composer": "7",
+    "work": "(songs)",
+    "note": "You've Got a Friend; Make You Feel My Love; Higher and Higher"
+   },
+   {
+    "half": null,
+    "composer": "8",
+    "work": "James Horner",
+    "note": "Titanic"
+   },
+   {
+    "half": null,
+    "composer": "9",
+    "work": "ABBA",
+    "note": "Mamma Mia"
+   },
+   {
+    "half": null,
+    "composer": "10",
+    "work": "(Tenovus)",
+    "note": "Sing for Life"
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2018-10-20.jpg"
+ },
+ {
+  "number": 19,
+  "folder": "19",
+  "date": "2019-01-24",
+  "dateLabel": "Thursday 24 January 2019",
+  "title": "5th Anniversary Gala Concert",
+  "slug": "2019-01-24-5th-anniversary-gala-concert",
+  "status": "Past",
+  "venue": "Queen Elizabeth Hall",
+  "conductors": "Pablo Urbina; Philip Keller",
+  "soloists": "Vitaly Pisarenko (piano)",
+  "programme": "Ruperto Chapí: El tambor de granaderos (prelude)\nPyotr Ilyich Tchaikovsky: Capriccio italien, Op. 45 (cond. Philip Keller)\nPyotr Ilyich Tchaikovsky: Piano Concerto No. 1 in B-flat minor, Op. 23\nEmma-Kate Matthews: Construction 003: axial/regional (world premiere) (world première)\nRichard Strauss: Der Rosenkavalier Suite",
+  "notes": "",
+  "posterSource": "2019-19-5th-anniversary-gala-concert-poster.pdf",
+  "programmeSource": "2019-19-5th-anniversary-gala-concert-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Ruperto Chapí",
+    "work": "El tambor de granaderos (prelude)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Capriccio italien, Op. 45",
+    "note": "cond. Philip Keller",
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Piano Concerto No. 1 in B-flat minor, Op. 23",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Emma-Kate Matthews",
+    "work": "Construction 003: axial/regional (world premiere)",
+    "note": "world première",
+    "half": null
+   },
+   {
+    "composer": "Richard Strauss",
+    "work": "Der Rosenkavalier Suite",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2019-01-24.jpg",
+  "programmeFile": "programmes/2019-01-24-programme.pdf"
+ },
+ {
+  "number": 20,
+  "folder": "20",
+  "date": "2019-04-06",
+  "dateLabel": "Saturday 6 April 2019",
+  "title": "¡Fiesta Española!",
+  "slug": "2019-04-06-fiesta-espanola",
+  "status": "Past",
+  "venue": "City of London School for Girls, Barbican",
+  "conductors": "Pablo Urbina",
+  "soloists": "Humberto de Lucía (guitar)",
+  "programme": "José González Granero: Gion (world première)\nEmmanuel Chabrier: España\nJoaquín Rodrigo: Concierto de Aranjuez (guitar: Humberto de Lucía)\nKoldo Pastor: Obertura Sinfónica No. 1\nPrieto: Sinfonía breve",
+  "notes": "",
+  "posterSource": "2019-20-fiesta-espanola-poster.pdf",
+  "programmeSource": "2019-20-fiesta-espanola-programme.pdf",
+  "pieces": [
+   {
+    "composer": "José González Granero",
+    "work": "Gion",
+    "note": "world première",
+    "half": null
+   },
+   {
+    "composer": "Emmanuel Chabrier",
+    "work": "España",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Joaquín Rodrigo",
+    "work": "Concierto de Aranjuez",
+    "note": "guitar: Humberto de Lucía",
+    "half": null
+   },
+   {
+    "composer": "Koldo Pastor",
+    "work": "Obertura Sinfónica No. 1",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Prieto",
+    "work": "Sinfonía breve",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2019-04-06.jpg",
+  "programmeFile": "programmes/2019-04-06-programme.pdf"
+ },
+ {
+  "number": 21,
+  "folder": "21",
+  "date": "2019-06-22",
+  "dateLabel": "Saturday 22 June 2019",
+  "title": "D-Day Commemoration Concert",
+  "slug": "2019-06-22-d-day-commemoration-concert",
+  "status": "Past",
+  "venue": "St Michael and All Angels, Bedford Park (Bedford Park Festival)",
+  "conductors": "Pablo Urbina",
+  "soloists": "Valentina Scheldhofen Ciardelli (double bass)",
+  "programme": "William Walton: Spitfire Prelude and Fugue\nMichael Kamen: Band of Brothers, Suite No. 2\nBohuslav Martinů: Memorial to Lidice\nSerge Koussevitzky: Double Bass Concerto, Op. 3 (soloist: Valentina Scheldhofen Ciardelli)\nInterval\nSergei Prokofiev: Symphony No. 6 in E-flat minor, Op. 111",
+  "notes": "75th anniversary of D-Day, part of the Bedford Park Festival, 8pm.",
+  "posterSource": "2019-21-prokofiev-6-banner.jpg",
+  "programmeSource": "2019-21-prokofiev-6-programme.pdf",
+  "pieces": [
+   {
+    "half": 1,
+    "composer": "William Walton",
+    "work": "Spitfire Prelude and Fugue",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "Michael Kamen",
+    "work": "Band of Brothers, Suite No. 2",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "Bohuslav Martinů",
+    "work": "Memorial to Lidice",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "Serge Koussevitzky",
+    "work": "Double Bass Concerto, Op. 3",
+    "note": "soloist: Valentina Scheldhofen Ciardelli"
+   },
+   {
+    "half": 2,
+    "composer": "Sergei Prokofiev",
+    "work": "Symphony No. 6 in E-flat minor, Op. 111",
+    "note": null
+   }
+  ],
+  "posterSize": [
+   1299,
+   697
+  ],
+  "posterFile": "posters/2019-06-22.jpg",
+  "programmeFile": "programmes/2019-06-22-programme.pdf"
+ },
+ {
+  "number": 22,
+  "folder": "22",
+  "date": "2019-11-23",
+  "dateLabel": "Saturday 23 November 2019",
+  "title": "A Sea Symphony",
+  "slug": "2019-11-23-a-sea-symphony",
+  "status": "Past",
+  "venue": "St Andrew's Church, Holborn (23 Nov) / St Peter & St Paul's Church, Bromley (30 Nov)",
+  "conductors": "Pablo Urbina; Philip Keller",
+  "soloists": "Lesley-Jane Rogers (soprano), Grant Doyle (baritone)",
+  "programme": "Richard Wagner: The Flying Dutchman Overture (cond. Philip Keller)\nJean Sibelius: The Oceanides, Op. 73\nRalph Vaughan Williams: A Sea Symphony (Symphony No. 1) (Lesley-Jane Roberts, Grant Doyle)",
+  "notes": "",
+  "posterSource": "2019-22-a-sea-symphony-poster.pdf",
+  "programmeSource": "2019-22-a-sea-symphony-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Richard Wagner",
+    "work": "The Flying Dutchman Overture",
+    "note": "cond. Philip Keller",
+    "half": null
+   },
+   {
+    "composer": "Jean Sibelius",
+    "work": "The Oceanides, Op. 73",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ralph Vaughan Williams",
+    "work": "A Sea Symphony (Symphony No. 1)",
+    "note": "Lesley-Jane Roberts, Grant Doyle",
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1154,
+   1600
+  ],
+  "posterFile": "posters/2019-11-23.jpg",
+  "programmeFile": "programmes/2019-11-23-programme.pdf"
+ },
+ {
+  "number": 23,
+  "folder": "23",
+  "date": "2020-01-25",
+  "dateLabel": "Saturday 25 January 2020",
+  "title": "Sibelius 5",
+  "slug": "2020-01-25-sibelius-5",
+  "status": "Past",
+  "venue": "Cecil Sharp House",
+  "conductors": "Thomas Payne",
+  "soloists": "Leonardo Pinho (horn)",
+  "programme": "John Adams: Short Ride in a Fast Machine\nReinhold Glière: Horn Concerto in B-flat major, Op. 91\nJean Sibelius: Symphony No. 5 in E-flat major, Op. 82",
+  "notes": "",
+  "posterSource": "2020-23-sibelius-5-poster.pdf",
+  "programmeSource": "2020-23-sibelius-5-programme.pdf",
+  "pieces": [
+   {
+    "composer": "John Adams",
+    "work": "Short Ride in a Fast Machine",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Reinhold Glière",
+    "work": "Horn Concerto in B-flat major, Op. 91",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Jean Sibelius",
+    "work": "Symphony No. 5 in E-flat major, Op. 82",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2020-01-25.jpg",
+  "programmeFile": "programmes/2020-01-25-programme.pdf"
+ },
+ {
+  "number": "",
+  "folder": "cancelled",
+  "date": "2020-04-04",
+  "dateLabel": "Saturday 4 April 2020",
+  "title": "Mahler 4 (cancelled)",
+  "slug": "2020-04-04-mahler-4-cancelled",
+  "status": "Cancelled",
+  "venue": "St John's Waterloo",
+  "conductors": "James Ham",
+  "soloists": "Suzanne Fischer (soprano)",
+  "programme": "Leoš Janáček: The Cunning Little Vixen: Suite (arr. Charles Mackerras)\nInterval\nGustav Mahler: Symphony No. 4 in G major (soprano: Suzanne Fischer)",
+  "notes": "Cancelled because of the COVID-19 lockdown. The programme had already been printed.",
+  "posterSource": "2020-cancelled-mahler-4-poster.pdf",
+  "programmeSource": "2020-cancelled-mahler-4-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Leoš Janáček",
+    "work": "The Cunning Little Vixen: Suite (arr. Charles Mackerras)",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "Gustav Mahler",
+    "work": "Symphony No. 4 in G major",
+    "note": "soprano: Suzanne Fischer",
+    "half": 2
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2020-04-04-cancelled.jpg",
+  "programmeFile": "programmes/2020-04-04-cancelled-programme.pdf"
+ },
+ {
+  "number": 24,
+  "folder": "24",
+  "date": "2020-10-26",
+  "dateLabel": "Monday 26 October 2020",
+  "title": "Magnificent Mondays",
+  "slug": "2020-10-26-magnificent-mondays",
+  "status": "Past",
+  "venue": "St Botolph's-without-Aldersgate",
+  "conductors": "Chris George",
+  "soloists": "",
+  "programme": "Wolfgang Amadeus Mozart: The Magic Flute: Overture\nLudwig van Beethoven: Symphony No. 5 in C minor, Op. 67",
+  "notes": "Covid-safe, socially distanced concert.",
+  "posterSource": "2020-24-magnificent-mondays-poster.pdf",
+  "programmeSource": "2020-24-magnificent-mondays-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "work": "The Magic Flute: Overture",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ludwig van Beethoven",
+    "work": "Symphony No. 5 in C minor, Op. 67",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1600,
+   1132
+  ],
+  "posterFile": "posters/2020-10-26.jpg",
+  "programmeFile": "programmes/2020-10-26-programme.pdf"
+ },
+ {
+  "number": 25,
+  "folder": "25",
+  "date": "2020-12-12",
+  "dateLabel": "Saturday 12 December 2020",
+  "title": "LC-Ho-Ho-Ho",
+  "slug": "2020-12-12-lc-ho-ho-ho",
+  "status": "Past",
+  "venue": "St Botolph's-without-Aldersgate",
+  "conductors": "Thomas Payne",
+  "soloists": "Arabella Parmar (violin)",
+  "programme": "Jean Sibelius: Finlandia, Op. 26\nMax Bruch: Violin Concerto No. 1: Adagio (violin: Arabella Parmar)\nPyotr Ilyich Tchaikovsky: The Nutcracker: Pas de deux\nSergei Prokofiev: Troika (Lieutenant Kijé)\nLeroy Anderson: Sleigh Ride",
+  "notes": "Thomas Payne's first concert as Music Director.",
+  "posterSource": "2020-25-lc-ho-ho-ho-poster.jpeg",
+  "programmeSource": "2020-25-lc-ho-ho-ho-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Jean Sibelius",
+    "work": "Finlandia, Op. 26",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Max Bruch",
+    "work": "Violin Concerto No. 1: Adagio",
+    "note": "violin: Arabella Parmar",
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "The Nutcracker: Pas de deux",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Sergei Prokofiev",
+    "work": "Troika (Lieutenant Kijé)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   940,
+   788
+  ],
+  "posterFile": "posters/2020-12-12.jpg",
+  "programmeFile": "programmes/2020-12-12-programme.pdf"
+ },
+ {
+  "number": 26,
+  "folder": "26",
+  "date": "2021-07-03",
+  "dateLabel": "Saturday 3 July 2021",
+  "title": "Dvořák 8 & Schubert Unfinished",
+  "slug": "2021-07-03-dvorak-8-schubert-unfinished",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "",
+  "programme": "Antonín Dvořák: Symphony No. 8 in G major, Op. 88\nFranz Schubert: Symphony No. 8 in B minor, \"Unfinished\", D. 759",
+  "notes": "Postponed from 26 June 2021; two performances, 5.30pm and 7.30pm.",
+  "posterSource": "2021-26-dvorak-8-poster.pdf",
+  "programmeSource": "2021-26-dvorak-8-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Antonín Dvořák",
+    "work": "Symphony No. 8 in G major, Op. 88",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Franz Schubert",
+    "work": "Symphony No. 8 in B minor, \"Unfinished\", D. 759",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2021-07-03.jpg",
+  "programmeFile": "programmes/2021-07-03-programme.pdf"
+ },
+ {
+  "number": 27,
+  "folder": "27",
+  "date": "2021-11-20",
+  "dateLabel": "Saturday 20 November 2021",
+  "title": "A Night at the Opera",
+  "slug": "2021-11-20-a-night-at-the-opera",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "Fiona Finsbury, Kathleen NicDiarmarda (sopranos), Florian Panzieri (tenor), Thomas Chenhall (baritone), Adam Maxey, Louis Hurst (bass-baritones)",
+  "programme": "Richard Wagner: Parsifal (excerpts)\nClaude Debussy: Pelléas et Mélisande (excerpts)\nGiacomo Puccini: La bohème (excerpts)\nGiuseppe Verdi: Don Carlo (excerpts)\nGiuseppe Verdi: La traviata (excerpts)",
+  "notes": "",
+  "posterSource": "2021-27-a-night-at-the-opera-poster.pdf",
+  "programmeSource": "2021-27-a-night-at-the-opera-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Richard Wagner",
+    "work": "Parsifal (excerpts)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Claude Debussy",
+    "work": "Pelléas et Mélisande (excerpts)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Giacomo Puccini",
+    "work": "La bohème (excerpts)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Giuseppe Verdi",
+    "work": "Don Carlo (excerpts)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Giuseppe Verdi",
+    "work": "La traviata (excerpts)",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2021-11-20.jpg",
+  "programmeFile": "programmes/2021-11-20-programme.pdf"
+ },
+ {
+  "number": 28,
+  "folder": "28",
+  "date": "2021-12-13",
+  "dateLabel": "Monday 13 December 2021",
+  "title": "Christmas Concert 2021",
+  "slug": "2021-12-13-christmas-concert-2021",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "",
+  "programme": "Felix Mendelssohn: The Hebrides Overture, Op. 26\nEdward Elgar: Nimrod (Enigma Variations, Op. 36 No. 9)\nPyotr Ilyich Tchaikovsky: Pas de deux\nLeroy Anderson: Sleigh Ride\nRobert Sheldon: A Most Wonderful Christmas\nCamille Saint-Saëns: The Swan (from The Carnival of the Animals)\nSamuel Coleridge-Taylor: Christmas Overture (music from 'The Forest of Wild Thyme', arr. Sydney Baynes)",
+  "notes": "",
+  "posterSource": "2021-28-christmas-concert-2021-poster.pdf",
+  "programmeSource": "2021-28-christmas-concert-2021-running-order.pdf",
+  "pieces": [
+   {
+    "composer": "Felix Mendelssohn",
+    "work": "The Hebrides Overture, Op. 26",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Edward Elgar",
+    "work": "Nimrod (Enigma Variations, Op. 36 No. 9)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Pas de deux",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Robert Sheldon",
+    "work": "A Most Wonderful Christmas",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Camille Saint-Saëns",
+    "work": "The Swan (from The Carnival of the Animals)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Samuel Coleridge-Taylor",
+    "work": "Christmas Overture (music from 'The Forest of Wild Thyme', arr. Sydney Baynes)",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2021-12-13.jpg",
+  "programmeFile": "programmes/2021-12-13-programme.pdf"
+ },
+ {
+  "number": 29,
+  "folder": "29",
+  "date": "2022-02-12",
+  "dateLabel": "Saturday 12 February 2022",
+  "title": "A Night of French Music",
+  "slug": "2022-02-12-a-night-of-french-music",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "Anna Noakes (flute)",
+  "programme": "Claude Debussy: La Mer\nMaurice Ravel: Ma mère l'Oye\nJean-Michel Damase: Flute Concerto",
+  "notes": "",
+  "posterSource": "2022-29-a-night-of-french-music-poster.pdf",
+  "programmeSource": "2022-29-a-night-of-french-music-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Claude Debussy",
+    "work": "La Mer",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Maurice Ravel",
+    "work": "Ma mère l'Oye",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Jean-Michel Damase",
+    "work": "Flute Concerto",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2022-02-12.jpg",
+  "programmeFile": "programmes/2022-02-12-programme.pdf"
+ },
+ {
+  "number": 30,
+  "folder": "30",
+  "date": "2022-04-02",
+  "dateLabel": "Saturday 2 April 2022",
+  "title": "Mahler 5",
+  "slug": "2022-04-02-mahler-5",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Chris George",
+  "soloists": "",
+  "programme": "Gustav Mahler: Symphony No. 5",
+  "notes": "",
+  "posterSource": "2022-30-mahler-5-poster.pdf",
+  "programmeSource": "2022-30-mahler-5-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Gustav Mahler",
+    "work": "Symphony No. 5",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2022-04-02.jpg",
+  "programmeFile": "programmes/2022-04-02-programme.pdf"
+ },
+ {
+  "number": 31,
+  "folder": "31",
+  "date": "2022-07-15",
+  "dateLabel": "Friday 15 July 2022",
+  "title": "Scheherazade",
+  "slug": "2022-07-15-scheherazade",
+  "status": "Past",
+  "venue": "Cadogan Hall",
+  "conductors": "Thomas Payne; Philip Keller",
+  "soloists": "Nadine Benjamin (soprano); Tim Yap (violin solo)",
+  "programme": "Richard Strauss: Vier letzte Lieder (Four Last Songs) (Nadine Benjamin (soprano))\nSergei Rachmaninoff: Isle of the Dead, Op. 29\nNikolai Rimsky-Korsakov: Scheherazade, Op. 35 (Tim Yap (violin solo))",
+  "notes": "",
+  "posterSource": "2022-31-scheherazade-poster.pdf",
+  "programmeSource": "2022-31-scheherazade-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Richard Strauss",
+    "work": "Vier letzte Lieder (Four Last Songs)",
+    "note": "Nadine Benjamin (soprano)",
+    "half": null
+   },
+   {
+    "composer": "Sergei Rachmaninoff",
+    "work": "Isle of the Dead, Op. 29",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Nikolai Rimsky-Korsakov",
+    "work": "Scheherazade, Op. 35",
+    "note": "Tim Yap (violin solo)",
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2022-07-15.jpg",
+  "programmeFile": "programmes/2022-07-15-programme.pdf"
+ },
+ {
+  "number": 32,
+  "folder": "32",
+  "date": "2022-11-12",
+  "dateLabel": "Saturday 12 November 2022",
+  "title": "Pathétique",
+  "slug": "2022-11-12-pathetique",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "",
+  "programme": "Richard Strauss: Tod und Verklärung, Op. 24\nPyotr Ilyich Tchaikovsky: Symphony No. 6 in B minor, \"Pathétique\", Op. 74",
+  "notes": "",
+  "posterSource": "2022-32-pathetique-poster.pdf",
+  "programmeSource": "2022-32-pathetique-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Richard Strauss",
+    "work": "Tod und Verklärung, Op. 24",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Symphony No. 6 in B minor, \"Pathétique\", Op. 74",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2022-11-12.jpg",
+  "programmeFile": "programmes/2022-11-12-programme.pdf"
+ },
+ {
+  "number": 33,
+  "folder": "33",
+  "date": "2022-12-03",
+  "dateLabel": "Saturday 3 December 2022",
+  "title": "Christmas Concert 2022",
+  "slug": "2022-12-03-christmas-concert-2022",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Chris George",
+  "soloists": "",
+  "programme": "Gioachino Rossini: The Thieving Magpie (La gazza ladra) Overture\nModest Mussorgsky: Night on Bald Mountain\nDmitri Shostakovich: Festive Overture, Op. 96\nMaurice Ravel: Pavane pour une infante défunte\nLeroy Anderson: A Christmas Festival\nLeroy Anderson: Sleigh Ride\nRobert Sheldon: A Most Wonderful Christmas\nChristmas carols for audience",
+  "notes": "",
+  "posterSource": "2022-33-christmas-concert-2022-poster.pdf",
+  "programmeSource": "2022-33-christmas-concert-2022-running-order.pdf",
+  "pieces": [
+   {
+    "composer": "Gioachino Rossini",
+    "work": "The Thieving Magpie (La gazza ladra) Overture",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Modest Mussorgsky",
+    "work": "Night on Bald Mountain",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Dmitri Shostakovich",
+    "work": "Festive Overture, Op. 96",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Maurice Ravel",
+    "work": "Pavane pour une infante défunte",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leroy Anderson",
+    "work": "A Christmas Festival",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Robert Sheldon",
+    "work": "A Most Wonderful Christmas",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "(carols)",
+    "work": "Christmas carols for audience",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2022-12-03.jpg",
+  "programmeFile": "programmes/2022-12-03-programme.pdf"
+ },
+ {
+  "number": 34,
+  "folder": "34",
+  "date": "2023-03-18",
+  "dateLabel": "Saturday 18 March 2023",
+  "title": "Mahler 1",
+  "slug": "2023-03-18-mahler-1",
+  "status": "Past",
+  "venue": "St James's Church, Sussex Gardens",
+  "conductors": "Philip Keller; Thomas Payne",
+  "soloists": "Stephen Bryant (violin)",
+  "programme": "Ethel Smyth: Overture to The Wreckers (cond. Philip Keller)\nGrace Williams: Violin Concerto (violin: Stephen Bryant; cond. Thomas Payne)\nGustav Mahler: Symphony No. 1 in D major",
+  "notes": "",
+  "posterSource": "2023-34-mahler-1-poster.pdf",
+  "programmeSource": "2023-34-mahler-1-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Ethel Smyth",
+    "work": "Overture to The Wreckers",
+    "note": "cond. Philip Keller",
+    "half": null
+   },
+   {
+    "composer": "Grace Williams",
+    "work": "Violin Concerto",
+    "note": "violin: Stephen Bryant; cond. Thomas Payne",
+    "half": null
+   },
+   {
+    "composer": "Gustav Mahler",
+    "work": "Symphony No. 1 in D major",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2023-03-18.jpg",
+  "programmeFile": "programmes/2023-03-18-programme.pdf"
+ },
+ {
+  "number": 35,
+  "folder": "35",
+  "date": "2023-04-15",
+  "dateLabel": "Saturday 15 April 2023",
+  "title": "Bach: St John Passion",
+  "slug": "2023-04-15-bach-st-john-passion",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "Eliza Lucyna Masewicz, Katie Macdonald, James Beddoe, Hector Bloggs, Twm Tegid Brunton; Hesperos (choir), Sam Leggett (tenor)",
+  "programme": "Johann Sebastian Bach: St John Passion, BWV 245 (Eliza Lucyna Masewicz, Katie Macdonald, James Beddoe, Hector Bloggs, Twm Tegid Brunton; Hesperos (choir))",
+  "notes": "",
+  "posterSource": "2023-35-st-john-passion-poster.pdf",
+  "programmeSource": "2023-35-st-john-passion-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Johann Sebastian Bach",
+    "work": "St John Passion, BWV 245",
+    "note": "Eliza Lucyna Masewicz, Katie Macdonald, James Beddoe, Hector Bloggs, Twm Tegid Brunton; Hesperos (choir)",
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2023-04-15.jpg",
+  "programmeFile": "programmes/2023-04-15-programme.pdf"
+ },
+ {
+  "number": 36,
+  "folder": "36",
+  "date": "2023-07-08",
+  "dateLabel": "Saturday 8 July 2023",
+  "title": "10th Anniversary Concert",
+  "slug": "2023-07-08-10th-anniversary-concert",
+  "status": "Past",
+  "venue": "Sinfonia Smith Square",
+  "conductors": "Thomas Payne",
+  "soloists": "Dominika Ács (flute), Jeremy Chan (piano)",
+  "programme": "Viktor Molnár: Contacts, for flute, voice & orchestra (UK première; flute and voice: Dominika Ács)\nSergei Rachmaninoff: Piano Concerto No. 2 in C minor, Op. 18 (Jeremy Chan (piano))\nBéla Bartók: Concerto for Orchestra, Sz. 116",
+  "notes": "",
+  "posterSource": "2023-36-10th-anniversary-concert-poster.pdf",
+  "programmeSource": "2023-36-10th-anniversary-concert-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Viktor Molnár",
+    "work": "Contacts, for flute, voice & orchestra",
+    "note": "UK première; flute and voice: Dominika Ács",
+    "half": null
+   },
+   {
+    "composer": "Sergei Rachmaninoff",
+    "work": "Piano Concerto No. 2 in C minor, Op. 18",
+    "note": "Jeremy Chan (piano)",
+    "half": null
+   },
+   {
+    "composer": "Béla Bartók",
+    "work": "Concerto for Orchestra, Sz. 116",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2023-07-08.jpg",
+  "programmeFile": "programmes/2023-07-08-programme.pdf"
+ },
+ {
+  "number": 37,
+  "folder": "37",
+  "date": "2023-11-11",
+  "dateLabel": "Saturday 11 November 2023",
+  "title": "La Valse",
+  "slug": "2023-11-11-la-valse",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Adrián Varela",
+  "soloists": "",
+  "programme": "Maurice Ravel: La Valse\nBenjamin Britten: Sinfonia da Requiem, Op. 20\nPyotr Ilyich Tchaikovsky: Swan Lake Suite, Op. 20a",
+  "notes": "",
+  "posterSource": "2023-37-la-valse-poster.jpg",
+  "programmeSource": "2023-37-la-valse-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Maurice Ravel",
+    "work": "La Valse",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Benjamin Britten",
+    "work": "Sinfonia da Requiem, Op. 20",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Swan Lake Suite, Op. 20a",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1131,
+   1600
+  ],
+  "posterFile": "posters/2023-11-11.jpg",
+  "programmeFile": "programmes/2023-11-11-programme.pdf"
+ },
+ {
+  "number": 38,
+  "folder": "38",
+  "date": "2023-12-01",
+  "dateLabel": "Friday 1 December 2023",
+  "title": "Christmas Concert 2023",
+  "slug": "2023-12-01-christmas-concert-2023",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Chris George",
+  "soloists": "",
+  "programme": "Richard Wagner: Die Meistersinger von Nürnberg: Overture\nOnce in Royal David's City (audience carol)\nPyotr Ilyich Tchaikovsky: The Nutcracker: Miniature Overture\nSilent Night (audience carol)\nJean Sibelius: Karelia Suite: Intermezzo, Ballade, Alla marcia\nInterval\nJean Sibelius: Finlandia\nMykola Leontovych: Carol of the Bells\nO Little Town of Bethlehem (audience carol)\nPyotr Ilyich Tchaikovsky: The Nutcracker: Trepak and Waltz of the Flowers\nO Come All Ye Faithful (audience carol)\nRobert Sheldon: A Most Wonderful Christmas\nLeroy Anderson: Sleigh Ride",
+  "notes": "",
+  "posterSource": "2023-38-christmas-concert-2023-poster.pdf",
+  "programmeSource": "2023-38-christmas-concert-2023-programme.pdf",
+  "pieces": [
+   {
+    "half": 1,
+    "composer": "Richard Wagner",
+    "work": "Die Meistersinger von Nürnberg: Overture",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "(carol)",
+    "work": "Once in Royal David's City",
+    "note": "audience carol"
+   },
+   {
+    "half": 1,
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "The Nutcracker: Miniature Overture",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "(carol)",
+    "work": "Silent Night",
+    "note": "audience carol"
+   },
+   {
+    "half": 1,
+    "composer": "Jean Sibelius",
+    "work": "Karelia Suite: Intermezzo, Ballade, Alla marcia",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "Jean Sibelius",
+    "work": "Finlandia",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "Mykola Leontovych",
+    "work": "Carol of the Bells",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "(carol)",
+    "work": "O Little Town of Bethlehem",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "The Nutcracker: Trepak and Waltz of the Flowers",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "(carol)",
+    "work": "O Come All Ye Faithful",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Robert Sheldon",
+    "work": "A Most Wonderful Christmas",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2023-12-01.jpg",
+  "programmeFile": "programmes/2023-12-01-programme.pdf"
+ },
+ {
+  "number": 39,
+  "folder": "39",
+  "date": "2024-03-24",
+  "dateLabel": "Sunday 24 March 2024",
+  "title": "Symphonie Fantastique",
+  "slug": "2024-03-24-symphonie-fantastique",
+  "status": "Past",
+  "venue": "Duke's Hall, Royal Academy of Music",
+  "conductors": "Thomas Payne",
+  "soloists": "Michael Gibson, Monika Evelin Liiv, Armand Rabot",
+  "programme": "Lili Boulanger: Faust et Hélène (cantata, 1913)\nHector Berlioz: Symphonie fantastique, Op. 14",
+  "notes": "",
+  "posterSource": "2024-39-symphonie-fantastique-poster.pdf",
+  "programmeSource": "2024-39-symphonie-fantastique-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Lili Boulanger",
+    "work": "Faust et Hélène (cantata, 1913)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Hector Berlioz",
+    "work": "Symphonie fantastique, Op. 14",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2024-03-24.jpg",
+  "programmeFile": "programmes/2024-03-24-programme.pdf"
+ },
+ {
+  "number": 40,
+  "folder": "40",
+  "date": "2024-07-06",
+  "dateLabel": "Saturday 6 July 2024",
+  "title": "Children's Concert: John Williams Film Music",
+  "slug": "2024-07-06-children-s-concert-john-williams-film-music",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "Presenter: Louis",
+  "programme": "1: John Williams (Superman (March))\n2: John Williams (Jurassic Park (theme))\n3: Aram Khachaturian (Adagio from Spartacus)\n4: John Williams (Star Wars: Princess Leia's Theme)\n5: John Williams (Star Wars: Main Title)\n6: (arr.) (Disney Dazzle (medley))",
+  "notes": "",
+  "posterSource": "2024-40-childrens-concert-film-music-poster.pdf",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "half": null,
+    "composer": "1",
+    "work": "John Williams",
+    "note": "Superman (March)"
+   },
+   {
+    "half": null,
+    "composer": "2",
+    "work": "John Williams",
+    "note": "Jurassic Park (theme)"
+   },
+   {
+    "half": null,
+    "composer": "3",
+    "work": "Aram Khachaturian",
+    "note": "Adagio from Spartacus"
+   },
+   {
+    "half": null,
+    "composer": "4",
+    "work": "John Williams",
+    "note": "Star Wars: Princess Leia's Theme"
+   },
+   {
+    "half": null,
+    "composer": "5",
+    "work": "John Williams",
+    "note": "Star Wars: Main Title"
+   },
+   {
+    "half": null,
+    "composer": "6",
+    "work": "(arr.)",
+    "note": "Disney Dazzle (medley)"
+   }
+  ],
+  "posterSize": [
+   1134,
+   1600
+  ],
+  "posterFile": "posters/2024-07-06.jpg"
+ },
+ {
+  "number": 41,
+  "folder": "41",
+  "date": "2024-07-14",
+  "dateLabel": "Sunday 14 July 2024",
+  "title": "LCO Goes to Hollywood",
+  "slug": "2024-07-14-lco-goes-to-hollywood",
+  "status": "Past",
+  "venue": "Cadogan Hall",
+  "conductors": "Thomas Payne; Philip Keller",
+  "soloists": "",
+  "programme": "Erich Wolfgang Korngold: The Sea Hawk: Suite for Orchestra\nJohn Williams: Theme from Jurassic Park\nWilliam Walton: Spitfire Prelude and Fugue (The First of the Few)\nJohn Williams: Theme from Schindler's List\nLeonard Bernstein: Symphonic Suite from On the Waterfront\nInterval\nJohn Williams: Theme from Superman\nBernard Herrmann: Vertigo Suite\nAram Khachaturian: Spartacus: Adagio\nJohn Williams: Star Wars: Suite for Orchestra",
+  "notes": "",
+  "posterSource": "2024-41-lco-goes-to-hollywood-poster.pdf",
+  "programmeSource": "2024-41-lco-goes-to-hollywood-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Erich Wolfgang Korngold",
+    "work": "The Sea Hawk: Suite for Orchestra",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "John Williams",
+    "work": "Theme from Jurassic Park",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "William Walton",
+    "work": "Spitfire Prelude and Fugue (The First of the Few)",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "John Williams",
+    "work": "Theme from Schindler's List",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "Leonard Bernstein",
+    "work": "Symphonic Suite from On the Waterfront",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "John Williams",
+    "work": "Theme from Superman",
+    "note": null,
+    "half": 2
+   },
+   {
+    "composer": "Bernard Herrmann",
+    "work": "Vertigo Suite",
+    "note": null,
+    "half": 2
+   },
+   {
+    "composer": "Aram Khachaturian",
+    "work": "Spartacus: Adagio",
+    "note": null,
+    "half": 2
+   },
+   {
+    "composer": "John Williams",
+    "work": "Star Wars: Suite for Orchestra",
+    "note": null,
+    "half": 2
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2024-07-14.jpg",
+  "programmeFile": "programmes/2024-07-14-programme.pdf"
+ },
+ {
+  "number": 42,
+  "folder": "42",
+  "date": "2024-11-16",
+  "dateLabel": "Saturday 16 November 2024",
+  "title": "Shakespeare",
+  "slug": "2024-11-16-shakespeare",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Adrián Varela",
+  "soloists": "",
+  "programme": "Felix Mendelssohn: A Midsummer Night's Dream\nWilliam Walton: Henry V\nLudwig van Beethoven: Coriolan Overture, Op. 62 (cond. Philip Keller)\nSergei Prokofiev: Romeo and Juliet",
+  "notes": "",
+  "posterSource": "2024-42-shakespeare-poster.pdf",
+  "programmeSource": "2024-42-shakespeare-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Felix Mendelssohn",
+    "work": "A Midsummer Night's Dream",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "William Walton",
+    "work": "Henry V",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ludwig van Beethoven",
+    "work": "Coriolan Overture, Op. 62",
+    "note": "cond. Philip Keller",
+    "half": null
+   },
+   {
+    "composer": "Sergei Prokofiev",
+    "work": "Romeo and Juliet",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2024-11-16.jpg",
+  "programmeFile": "programmes/2024-11-16-programme.pdf"
+ },
+ {
+  "number": 43,
+  "folder": "43",
+  "date": "2024-12-07",
+  "dateLabel": "Saturday 7 December 2024",
+  "title": "Winter Concert 2024",
+  "slug": "2024-12-07-winter-concert-2024",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "",
+  "programme": "Gioachino Rossini: William Tell Overture\nAntonín Dvořák: Slavonic Dances, Op. 46 No. 8 and Op. 72 No. 2\nGod Rest Ye Merry Gentlemen (audience carol)\nPyotr Ilyich Tchaikovsky: Andante cantabile for cello and strings (cello: Alex Acomb)\nHark the Herald Angels Sing (audience carol)\nInterval\nSiobhan Connellan: Lux Brumalis (Winter's Light) (world première)\nSilent Night (audience carol)\nSergei Prokofiev: Troika (Lieutenant Kijé) (conducted by Dominic Harries)\nRobert Sheldon: A Most Wonderful Christmas\nO Come All Ye Faithful (audience carol)\nLeroy Anderson: Sleigh Ride",
+  "notes": "",
+  "posterSource": "2024-43-christmas-concert-2024-poster.pdf",
+  "programmeSource": "2024-43-christmas-concert-2024-programme.pdf",
+  "pieces": [
+   {
+    "half": 1,
+    "composer": "Gioachino Rossini",
+    "work": "William Tell Overture",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "Antonín Dvořák",
+    "work": "Slavonic Dances, Op. 46 No. 8 and Op. 72 No. 2",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "(carol)",
+    "work": "God Rest Ye Merry Gentlemen",
+    "note": "audience carol"
+   },
+   {
+    "half": 1,
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "Andante cantabile for cello and strings",
+    "note": "cello: Alex Acomb"
+   },
+   {
+    "half": 1,
+    "composer": "(carol)",
+    "work": "Hark the Herald Angels Sing",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Siobhan Connellan",
+    "work": "Lux Brumalis (Winter's Light)",
+    "note": "world première"
+   },
+   {
+    "half": 2,
+    "composer": "(carol)",
+    "work": "Silent Night",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Sergei Prokofiev",
+    "work": "Troika (Lieutenant Kijé)",
+    "note": "conducted by Dominic Harries"
+   },
+   {
+    "half": 2,
+    "composer": "Robert Sheldon",
+    "work": "A Most Wonderful Christmas",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "(carol)",
+    "work": "O Come All Ye Faithful",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2024-12-07.jpg",
+  "programmeFile": "programmes/2024-12-07-programme.pdf"
+ },
+ {
+  "number": 44,
+  "folder": "44",
+  "date": "2025-02-08",
+  "dateLabel": "Saturday 8 February 2025",
+  "title": "Strings, Wind and Brass",
+  "slug": "2025-02-08-strings-wind-and-brass",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Chris George; Thomas Payne",
+  "soloists": "",
+  "programme": "Henry Purcell: Four-Part Fantasia in F, Z. 737 (strings, cond. Chris George)\nMichael Tippett: Concerto for Double String Orchestra (strings, cond. Chris George)\nInterval\nSamuel R. Hazo: Arabesque (wind and brass, cond. Thomas Payne)\nGustav Holst: First Suite in E-flat (wind and brass)\nRichard Wagner: Lohengrin: Elsa's Procession (wind and brass)\nJoaquín Rodrigo: Adagio for Wind Orchestra (wind and brass)\nStephen Montague: Intrada 1631 (wind and brass)",
+  "notes": "",
+  "posterSource": "2025-44-strings-wind-and-brass-poster.pdf",
+  "programmeSource": "2025-44-strings-wind-and-brass-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Henry Purcell",
+    "work": "Four-Part Fantasia in F, Z. 737",
+    "note": "strings, cond. Chris George",
+    "half": 1
+   },
+   {
+    "composer": "Michael Tippett",
+    "work": "Concerto for Double String Orchestra",
+    "note": "strings, cond. Chris George",
+    "half": 1
+   },
+   {
+    "composer": "Samuel R. Hazo",
+    "work": "Arabesque",
+    "note": "wind and brass, cond. Thomas Payne",
+    "half": 2
+   },
+   {
+    "composer": "Gustav Holst",
+    "work": "First Suite in E-flat",
+    "note": "wind and brass",
+    "half": 2
+   },
+   {
+    "composer": "Richard Wagner",
+    "work": "Lohengrin: Elsa's Procession",
+    "note": "wind and brass",
+    "half": 2
+   },
+   {
+    "composer": "Joaquín Rodrigo",
+    "work": "Adagio for Wind Orchestra",
+    "note": "wind and brass",
+    "half": 2
+   },
+   {
+    "composer": "Stephen Montague",
+    "work": "Intrada 1631",
+    "note": "wind and brass",
+    "half": 2
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2025-02-08.jpg",
+  "programmeFile": "programmes/2025-02-08-programme.pdf"
+ },
+ {
+  "number": 45,
+  "folder": "45",
+  "date": "2025-04-12",
+  "dateLabel": "Saturday 12 April 2025",
+  "title": "Visions From Earth",
+  "slug": "2025-04-12-visions-from-earth",
+  "status": "Past",
+  "venue": "Sinfonia Smith Square",
+  "conductors": "Adrián Varela",
+  "soloists": "",
+  "programme": "Richard Strauss: Also sprach Zarathustra, Op. 30\nClaude Debussy: Prélude à l'après-midi d'un faune\nOttorino Respighi: Pines of Rome (Pini di Roma)",
+  "notes": "",
+  "posterSource": "2025-45-visions-from-earth-poster.pdf",
+  "programmeSource": "2025-45-visions-from-earth-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Richard Strauss",
+    "work": "Also sprach Zarathustra, Op. 30",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Claude Debussy",
+    "work": "Prélude à l'après-midi d'un faune",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Ottorino Respighi",
+    "work": "Pines of Rome (Pini di Roma)",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2025-04-12.jpg",
+  "programmeFile": "programmes/2025-04-12-programme.pdf"
+ },
+ {
+  "number": 46,
+  "folder": "46",
+  "date": "2025-05-31",
+  "dateLabel": "Saturday 31 May 2025",
+  "title": "Children's Concert",
+  "slug": "2025-05-31-children-s-concert",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "Presenter: Jasmine",
+  "programme": "1: Ben Morales Frost (Ignition)\n2: Edvard Grieg (Peer Gynt: Morning Mood)\n3: Edvard Grieg (Peer Gynt: In the Hall of the Mountain King)\n4: Siobhan Connellan (Lux Brumalis (Winter's Light))\n5: (arr.) (Disney Dazzle (8 Disney songs))",
+  "notes": "",
+  "posterSource": "2025-46-childrens-concert-poster.pdf",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "half": null,
+    "composer": "1",
+    "work": "Ben Morales Frost",
+    "note": "Ignition"
+   },
+   {
+    "half": null,
+    "composer": "2",
+    "work": "Edvard Grieg",
+    "note": "Peer Gynt: Morning Mood"
+   },
+   {
+    "half": null,
+    "composer": "3",
+    "work": "Edvard Grieg",
+    "note": "Peer Gynt: In the Hall of the Mountain King"
+   },
+   {
+    "half": null,
+    "composer": "4",
+    "work": "Siobhan Connellan",
+    "note": "Lux Brumalis (Winter's Light)"
+   },
+   {
+    "half": null,
+    "composer": "5",
+    "work": "(arr.)",
+    "note": "Disney Dazzle (8 Disney songs)"
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2025-05-31.jpg"
+ },
+ {
+  "number": 47,
+  "folder": "47",
+  "date": "2025-07-05",
+  "dateLabel": "Saturday 5 July 2025",
+  "title": "Rachmaninoff 2",
+  "slug": "2025-07-05-rachmaninoff-2",
+  "status": "Past",
+  "venue": "St John's Waterloo",
+  "conductors": "Thomas Payne",
+  "soloists": "Ferec Necef (cello)",
+  "programme": "Giovanni Gabrieli: Canzon in Echo Duodecimi Toni a 10 (Sacrae symphoniae, 1597)\nDmitri Shostakovich: Cello Concerto No. 1 in E-flat major, Op. 107\nSergei Rachmaninoff: Symphony No. 2 in E minor, Op. 27",
+  "notes": "",
+  "posterSource": "2025-47-rachmaninoff-2-poster.pdf",
+  "programmeSource": "2025-47-rachmaninoff-2-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Giovanni Gabrieli",
+    "work": "Canzon in Echo Duodecimi Toni a 10 (Sacrae symphoniae, 1597)",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Dmitri Shostakovich",
+    "work": "Cello Concerto No. 1 in E-flat major, Op. 107",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Sergei Rachmaninoff",
+    "work": "Symphony No. 2 in E minor, Op. 27",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2025-07-05.jpg",
+  "programmeFile": "programmes/2025-07-05-programme.pdf"
+ },
+ {
+  "number": 48,
+  "folder": "48",
+  "date": "2025-11-08",
+  "dateLabel": "Saturday 8 November 2025",
+  "title": "Bruckner 4",
+  "slug": "2025-11-08-bruckner-4",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Adrián Varela",
+  "soloists": "Ralph Lane (clarinet)",
+  "programme": "Anton Bruckner: Symphony No. 4 in E-flat major, \"Romantic\"\nWolfgang Amadeus Mozart: Clarinet Concerto in A major, K. 622",
+  "notes": "",
+  "posterSource": "2025-48-bruckner-4-poster.pdf",
+  "programmeSource": "2025-48-bruckner-4-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Anton Bruckner",
+    "work": "Symphony No. 4 in E-flat major, \"Romantic\"",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "work": "Clarinet Concerto in A major, K. 622",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2025-11-08.jpg",
+  "programmeFile": "programmes/2025-11-08-programme.pdf"
+ },
+ {
+  "number": 49,
+  "folder": "49",
+  "date": "2025-12-06",
+  "dateLabel": "Saturday 6 December 2025",
+  "title": "A Viennese Christmas",
+  "slug": "2025-12-06-a-viennese-christmas",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "",
+  "programme": "Engelbert Humperdinck: Hänsel und Gretel: Overture\nJohann Strauss II: Kaiser-Walzer (Emperor Waltz)\nHark the Herald Angels Sing (audience carol)\nCamille Saint-Saëns: The Swan (cello: Rebecca Burden)\nGod Rest You Merry Gentlemen (audience carol)\nJohann Strauss II: Unter Donner und Blitz (Thunder and Lightning Polka)\nInterval\nJohann Strauss II: An der schönen blauen Donau (The Blue Danube)\nSilent Night (audience carol)\nSergei Prokofiev: Troika (Lieutenant Kijé)\nRobert Sheldon: A Most Wonderful Christmas\nO Come All Ye Faithful (audience carol)\nLeroy Anderson: Sleigh Ride",
+  "notes": "",
+  "posterSource": "2025-49-a-viennese-christmas-poster.pdf",
+  "programmeSource": "2025-49-a-viennese-christmas-programme.pdf",
+  "pieces": [
+   {
+    "half": 1,
+    "composer": "Engelbert Humperdinck",
+    "work": "Hänsel und Gretel: Overture",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "Johann Strauss II",
+    "work": "Kaiser-Walzer (Emperor Waltz)",
+    "note": null
+   },
+   {
+    "half": 1,
+    "composer": "(carol)",
+    "work": "Hark the Herald Angels Sing",
+    "note": "audience carol"
+   },
+   {
+    "half": 1,
+    "composer": "Camille Saint-Saëns",
+    "work": "The Swan",
+    "note": "cello: Rebecca Burden"
+   },
+   {
+    "half": 1,
+    "composer": "(carol)",
+    "work": "God Rest You Merry Gentlemen",
+    "note": "audience carol"
+   },
+   {
+    "half": 1,
+    "composer": "Johann Strauss II",
+    "work": "Unter Donner und Blitz (Thunder and Lightning Polka)",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "Johann Strauss II",
+    "work": "An der schönen blauen Donau (The Blue Danube)",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "(carol)",
+    "work": "Silent Night",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Sergei Prokofiev",
+    "work": "Troika (Lieutenant Kijé)",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "Robert Sheldon",
+    "work": "A Most Wonderful Christmas",
+    "note": null
+   },
+   {
+    "half": 2,
+    "composer": "(carol)",
+    "work": "O Come All Ye Faithful",
+    "note": "audience carol"
+   },
+   {
+    "half": 2,
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2025-12-06.jpg",
+  "programmeFile": "programmes/2025-12-06-programme.pdf"
+ },
+ {
+  "number": 50,
+  "folder": "50",
+  "date": "2026-02-07",
+  "dateLabel": "Saturday 7 February 2026",
+  "title": "Fire & Foundry",
+  "slug": "2026-02-07-fire-foundry",
+  "status": "Past",
+  "venue": "St Mark's, Regent's Park",
+  "conductors": "Adrián Varela",
+  "soloists": "",
+  "programme": "Alexander Mosolov: Iron Foundry (Zavod), Op. 19\nMaurice Ravel: Boléro\nIgor Stravinsky: The Firebird\nAlberto Ginastera: Dances from Estancia, Op. 8a",
+  "notes": "",
+  "posterSource": "2026-50-fire-and-foundry-poster.pdf",
+  "programmeSource": "2026-50-fire-and-foundry-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Alexander Mosolov",
+    "work": "Iron Foundry (Zavod), Op. 19",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Maurice Ravel",
+    "work": "Boléro",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Igor Stravinsky",
+    "work": "The Firebird",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Alberto Ginastera",
+    "work": "Dances from Estancia, Op. 8a",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2026-02-07.jpg",
+  "programmeFile": "programmes/2026-02-07-programme.pdf"
+ },
+ {
+  "number": 51,
+  "folder": "51",
+  "date": "2026-03-28",
+  "dateLabel": "Saturday 28 March 2026",
+  "title": "Elgar, Ravel & Gershwin",
+  "slug": "2026-03-28-elgar-ravel-gershwin",
+  "status": "Past",
+  "venue": "St John's Waterloo",
+  "conductors": "Thomas Payne",
+  "soloists": "Rustam Khanmurzin (piano)",
+  "programme": "Edward Elgar: In the South (Alassio)\nMaurice Ravel: Piano Concerto in G major (piano: Rustam Khanmurzin)\nInterval\nAnna Clyne: Masquerade\nGeorge Gershwin: An American in Paris",
+  "notes": "",
+  "posterSource": "2026-51-elgar-ravel-gershwin-poster.pdf",
+  "programmeSource": "2026-51-elgar-ravel-gershwin-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Edward Elgar",
+    "work": "In the South (Alassio)",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "Maurice Ravel",
+    "work": "Piano Concerto in G major",
+    "note": "piano: Rustam Khanmurzin",
+    "half": 1
+   },
+   {
+    "composer": "Anna Clyne",
+    "work": "Masquerade",
+    "note": null,
+    "half": 2
+   },
+   {
+    "composer": "George Gershwin",
+    "work": "An American in Paris",
+    "note": null,
+    "half": 2
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2026-03-28.jpg",
+  "programmeFile": "programmes/2026-03-28-programme.pdf"
+ },
+ {
+  "number": 52,
+  "folder": "52",
+  "date": "2026-04-18",
+  "dateLabel": "Saturday 18 April 2026",
+  "title": "Children's Concert: Pirates and Princesses",
+  "slug": "2026-04-18-children-s-concert-pirates-and-princesses",
+  "status": "Past",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Thomas Payne",
+  "soloists": "Presenter: Jasmine",
+  "programme": "1: Ben Morales Frost (Ignition)\n2: Leroy Anderson (The Typewriter)\n3: (trad. / arr.) (Pirate Dance)\n4: Leroy Anderson (The Waltzing Cat)\n5: Leroy Anderson (Horse and Buggy)\n6: (arr.) (Frozen (Disney))",
+  "notes": "",
+  "posterSource": "2026-52-pirates-and-princesses-poster.pdf",
+  "programmeSource": "",
+  "pieces": [
+   {
+    "half": null,
+    "composer": "1",
+    "work": "Ben Morales Frost",
+    "note": "Ignition"
+   },
+   {
+    "half": null,
+    "composer": "2",
+    "work": "Leroy Anderson",
+    "note": "The Typewriter"
+   },
+   {
+    "half": null,
+    "composer": "3",
+    "work": "(trad. / arr.)",
+    "note": "Pirate Dance"
+   },
+   {
+    "half": null,
+    "composer": "4",
+    "work": "Leroy Anderson",
+    "note": "The Waltzing Cat"
+   },
+   {
+    "half": null,
+    "composer": "5",
+    "work": "Leroy Anderson",
+    "note": "Horse and Buggy"
+   },
+   {
+    "half": null,
+    "composer": "6",
+    "work": "(arr.)",
+    "note": "Frozen (Disney)"
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2026-04-18.jpg"
+ },
+ {
+  "number": 53,
+  "folder": "53",
+  "date": "2026-07-04",
+  "dateLabel": "Saturday 4 July 2026",
+  "title": "From Tragedy to Triumph",
+  "slug": "2026-07-04-from-tragedy-to-triumph",
+  "status": "Past",
+  "venue": "Sinfonia Smith Square",
+  "conductors": "Philip Keller; Thomas Payne",
+  "soloists": "",
+  "programme": "Johannes Brahms: Tragic Overture, Op. 81\nJean Sibelius: Valse triste, Op. 44 No. 1\nDmitri Shostakovich: Symphony No. 7 in C major, Op. 60, \"Leningrad\"",
+  "notes": "",
+  "posterSource": "2026-53-from-tragedy-to-triumph-poster.pdf",
+  "programmeSource": "2026-53-from-tragedy-to-triumph-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Johannes Brahms",
+    "work": "Tragic Overture, Op. 81",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Jean Sibelius",
+    "work": "Valse triste, Op. 44 No. 1",
+    "note": null,
+    "half": null
+   },
+   {
+    "composer": "Dmitri Shostakovich",
+    "work": "Symphony No. 7 in C major, Op. 60, \"Leningrad\"",
+    "note": null,
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2026-07-04.jpg",
+  "programmeFile": "programmes/2026-07-04-programme.pdf"
+ },
+ {
+  "number": 54,
+  "folder": "54",
+  "date": "2026-11-21",
+  "dateLabel": "Saturday 21 November 2026",
+  "title": "Mahler 2: Resurrection",
+  "slug": "2026-11-21-mahler-2-resurrection",
+  "status": "Past",
+  "venue": "Fairfield Halls, Croydon",
+  "conductors": "Adrián Varela",
+  "soloists": "Iúnó Connolly (soprano), Hannah Morley (mezzo-soprano); Hesperos Choir and The Elysian Singers",
+  "programme": "Gustav Mahler: Symphony No. 2 in C minor, \"Resurrection\" (The Elysian Singers & Hesperos Choir; soloists not named in listing)",
+  "notes": "",
+  "posterSource": "2026-54-mahler-2-resurrection-poster.pdf",
+  "programmeSource": "2026-54-mahler-2-resurrection-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Gustav Mahler",
+    "work": "Symphony No. 2 in C minor, \"Resurrection\"",
+    "note": "The Elysian Singers & Hesperos Choir; soloists not named in listing",
+    "half": null
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2026-11-21.jpg",
+  "programmeFile": "programmes/2026-11-21-programme.pdf"
+ },
+ {
+  "number": 55,
+  "folder": "55",
+  "date": "2026-12-11",
+  "dateLabel": "Friday 11 December 2026",
+  "title": "Christmas in Hollywood",
+  "slug": "2026-12-11-christmas-in-hollywood",
+  "status": "Upcoming",
+  "venue": "St Gabriel's, Pimlico",
+  "conductors": "Adrián Varela; Philip Keller",
+  "soloists": "",
+  "programme": "Wolfgang Amadeus Mozart: The Marriage of Figaro: Overture\nHark the Herald Angels Sing (audience carol)\nÉmile Waldteufel: The Skaters' Waltz\nSussex Carol (audience carol)\nJohn Williams: Somewhere in My Memory (Home Alone)\nPyotr Ilyich Tchaikovsky: The Nutcracker: Trepak\nInterval\nPyotr Ilyich Tchaikovsky: The Sleeping Beauty: Waltz\nO Holy Night (audience carol)\nCamille Saint-Saëns: Danse macabre (conducted by Philip Keller; violin solo: Tim Yap)\nRobert Sheldon: A Most Wonderful Christmas\nO Come All Ye Faithful (audience carol)\nLeroy Anderson: Sleigh Ride",
+  "notes": "Winter Concert.",
+  "posterSource": "2026-55-christmas-in-hollywood-poster.pdf",
+  "programmeSource": "2026-55-christmas-in-hollywood-programme.pdf",
+  "pieces": [
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "work": "The Marriage of Figaro: Overture",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "(carol)",
+    "work": "Hark the Herald Angels Sing",
+    "note": "audience carol",
+    "half": 1
+   },
+   {
+    "composer": "Émile Waldteufel",
+    "work": "The Skaters' Waltz",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "(carol)",
+    "work": "Sussex Carol",
+    "note": "audience carol",
+    "half": 1
+   },
+   {
+    "composer": "John Williams",
+    "work": "Somewhere in My Memory (Home Alone)",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "The Nutcracker: Trepak",
+    "note": null,
+    "half": 1
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "The Sleeping Beauty: Waltz",
+    "note": null,
+    "half": 2
+   },
+   {
+    "composer": "(carol)",
+    "work": "O Holy Night",
+    "note": "audience carol",
+    "half": 2
+   },
+   {
+    "composer": "Camille Saint-Saëns",
+    "work": "Danse macabre",
+    "note": "conducted by Philip Keller; violin solo: Tim Yap",
+    "half": 2
+   },
+   {
+    "composer": "Robert Sheldon",
+    "work": "A Most Wonderful Christmas",
+    "note": null,
+    "half": 2
+   },
+   {
+    "composer": "(carol)",
+    "work": "O Come All Ye Faithful",
+    "note": "audience carol",
+    "half": 2
+   },
+   {
+    "composer": "Leroy Anderson",
+    "work": "Sleigh Ride",
+    "note": null,
+    "half": 2
+   }
+  ],
+  "posterSize": [
+   1132,
+   1600
+  ],
+  "posterFile": "posters/2026-12-11.jpg",
+  "programmeFile": "programmes/2026-12-11-programme.pdf"
+ }
+]
