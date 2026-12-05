@@ -40,10 +40,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   640,
-   252
-  ],
   "posterFile": "posters/2013-04-20.jpg"
  },
  {
@@ -86,10 +82,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2013-11-30.jpg",
   "programmeFile": "programmes/2013-11-30-programme.pdf"
@@ -135,10 +127,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1124,
-   1600
-  ],
   "posterFile": "posters/2014-03-29.jpg",
   "programmeFile": "programmes/2014-03-29-programme.pdf"
  },
@@ -177,10 +165,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   449,
-   638
-  ],
   "posterFile": "posters/2014-07-06.jpg"
  },
  {
@@ -218,10 +202,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1600,
-   1078
-  ],
   "posterFile": "posters/2014-11-30.jpg"
  },
  {
@@ -258,10 +238,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1131,
-   1600
   ],
   "posterFile": "posters/2015-03-29.jpg",
   "programmeFile": "programmes/2015-03-29-programme.pdf"
@@ -325,10 +301,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1131,
-   1600
-  ],
   "posterFile": "posters/2015-07-04.jpg",
   "programmeFile": "programmes/2015-07-04-programme.pdf"
  },
@@ -366,10 +338,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1136,
-   1600
   ],
   "posterFile": "posters/2015-11-29.jpg",
   "programmeFile": "programmes/2015-11-29-programme.pdf"
@@ -409,10 +377,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2016-04-02.jpg",
   "programmeFile": "programmes/2016-04-02-programme.pdf"
  },
@@ -450,10 +414,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2016-07-02.jpg",
   "programmeFile": "programmes/2016-07-02-programme.pdf"
@@ -499,10 +459,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2016-11-26.jpg",
   "programmeFile": "programmes/2016-11-26-programme.pdf"
  },
@@ -540,10 +496,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2017-03-26.jpg",
   "programmeFile": "programmes/2017-03-26-programme.pdf"
@@ -589,10 +541,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2017-06-17.jpg"
  },
  {
@@ -623,10 +571,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2017-11-19.jpg",
   "programmeFile": "programmes/2017-11-19-programme.pdf"
@@ -672,10 +616,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2018-03-10.jpg",
   "programmeFile": "programmes/2018-03-10-programme.pdf"
  },
@@ -720,10 +660,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2018-06-09.jpg"
  },
  {
@@ -742,10 +678,6 @@
   "posterSource": "2018-17-an-afternoon-of-film-music-poster.pdf",
   "programmeSource": "",
   "pieces": [],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2018-07-14.jpg"
  },
  {
@@ -759,75 +691,71 @@
   "venue": "Christ Church, Turnham Green, Chiswick",
   "conductors": "Pablo Urbina",
   "soloists": "Tenovus Cancer Care choir",
-  "programme": "1: Elmer Bernstein (The Big Country (theme))\n2: John Williams (E.T. the Extra-Terrestrial)\n3: Ennio Morricone (Gabriel's Oboe (The Mission))\n4: Elmer Bernstein (The Magnificent Seven)\n5: Pyotr Ilyich Tchaikovsky (The Nutcracker Suite (selections))\n6: Klaus Badelt / Hans Zimmer (Pirates of the Caribbean)\n7: (songs) (You've Got a Friend; Make You Feel My Love; Higher and Higher)\n8: James Horner (Titanic)\n9: ABBA (Mamma Mia)\n10: (Tenovus) (Sing for Life)",
+  "programme": "Elmer Bernstein: The Big Country (theme) (orchestra only)\nJohn Williams: E.T. the Extra-Terrestrial (orchestra only)\nEnnio Morricone: Gabriel's Oboe (The Mission) (orchestra only)\nElmer Bernstein: The Magnificent Seven (orchestra only)\nPyotr Ilyich Tchaikovsky: The Nutcracker Suite (selections) (orchestra only)\nKlaus Badelt and Hans Zimmer: Pirates of the Caribbean (orchestra only)\nYou've Got a Friend; Make You Feel My Love; Higher and Higher (Tenovus choir only)\nJames Horner: Titanic (choir and orchestra)\nABBA: Mamma Mia (choir and orchestra)\nSing for Life (choir and orchestra)",
   "notes": "",
   "posterSource": "2018-18-autumn-concert-chiswick-poster.jpg",
   "programmeSource": "",
   "pieces": [
    {
     "half": null,
-    "composer": "1",
-    "work": "Elmer Bernstein",
-    "note": "The Big Country (theme)"
+    "composer": "Elmer Bernstein",
+    "work": "The Big Country (theme)",
+    "note": "orchestra only"
    },
    {
     "half": null,
-    "composer": "2",
-    "work": "John Williams",
-    "note": "E.T. the Extra-Terrestrial"
+    "composer": "John Williams",
+    "work": "E.T. the Extra-Terrestrial",
+    "note": "orchestra only"
    },
    {
     "half": null,
-    "composer": "3",
-    "work": "Ennio Morricone",
-    "note": "Gabriel's Oboe (The Mission)"
+    "composer": "Ennio Morricone",
+    "work": "Gabriel's Oboe (The Mission)",
+    "note": "orchestra only"
    },
    {
     "half": null,
-    "composer": "4",
-    "work": "Elmer Bernstein",
-    "note": "The Magnificent Seven"
+    "composer": "Elmer Bernstein",
+    "work": "The Magnificent Seven",
+    "note": "orchestra only"
    },
    {
     "half": null,
-    "composer": "5",
-    "work": "Pyotr Ilyich Tchaikovsky",
-    "note": "The Nutcracker Suite (selections)"
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "work": "The Nutcracker Suite (selections)",
+    "note": "orchestra only"
    },
    {
     "half": null,
-    "composer": "6",
-    "work": "Klaus Badelt / Hans Zimmer",
-    "note": "Pirates of the Caribbean"
+    "composer": "Klaus Badelt and Hans Zimmer",
+    "work": "Pirates of the Caribbean",
+    "note": "orchestra only"
    },
    {
     "half": null,
-    "composer": "7",
-    "work": "(songs)",
-    "note": "You've Got a Friend; Make You Feel My Love; Higher and Higher"
+    "composer": "(songs)",
+    "work": "You've Got a Friend; Make You Feel My Love; Higher and Higher",
+    "note": "Tenovus choir only"
    },
    {
     "half": null,
-    "composer": "8",
-    "work": "James Horner",
-    "note": "Titanic"
+    "composer": "James Horner",
+    "work": "Titanic",
+    "note": "choir and orchestra"
    },
    {
     "half": null,
-    "composer": "9",
-    "work": "ABBA",
-    "note": "Mamma Mia"
+    "composer": "ABBA",
+    "work": "Mamma Mia",
+    "note": "choir and orchestra"
    },
    {
     "half": null,
-    "composer": "10",
-    "work": "(Tenovus)",
-    "note": "Sing for Life"
+    "composer": "(Tenovus)",
+    "work": "Sing for Life",
+    "note": "choir and orchestra"
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2018-10-20.jpg"
  },
@@ -877,10 +805,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2019-01-24.jpg",
   "programmeFile": "programmes/2019-01-24-programme.pdf"
@@ -932,10 +856,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2019-04-06.jpg",
   "programmeFile": "programmes/2019-04-06-programme.pdf"
  },
@@ -986,10 +906,6 @@
     "note": null
    }
   ],
-  "posterSize": [
-   1299,
-   697
-  ],
   "posterFile": "posters/2019-06-22.jpg",
   "programmeFile": "programmes/2019-06-22-programme.pdf"
  },
@@ -1027,10 +943,6 @@
     "note": "Lesley-Jane Roberts, Grant Doyle",
     "half": null
    }
-  ],
-  "posterSize": [
-   1154,
-   1600
   ],
   "posterFile": "posters/2019-11-23.jpg",
   "programmeFile": "programmes/2019-11-23-programme.pdf"
@@ -1070,10 +982,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2020-01-25.jpg",
   "programmeFile": "programmes/2020-01-25-programme.pdf"
  },
@@ -1106,10 +1014,6 @@
     "half": 2
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2020-04-04-cancelled.jpg",
   "programmeFile": "programmes/2020-04-04-cancelled-programme.pdf"
  },
@@ -1141,10 +1045,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1600,
-   1132
   ],
   "posterFile": "posters/2020-10-26.jpg",
   "programmeFile": "programmes/2020-10-26-programme.pdf"
@@ -1196,10 +1096,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   940,
-   788
-  ],
   "posterFile": "posters/2020-12-12.jpg",
   "programmeFile": "programmes/2020-12-12-programme.pdf"
  },
@@ -1231,10 +1127,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2021-07-03.jpg",
   "programmeFile": "programmes/2021-07-03-programme.pdf"
@@ -1285,10 +1177,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2021-11-20.jpg",
   "programmeFile": "programmes/2021-11-20-programme.pdf"
@@ -1352,10 +1240,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2021-12-13.jpg",
   "programmeFile": "programmes/2021-12-13-programme.pdf"
  },
@@ -1394,10 +1278,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2022-02-12.jpg",
   "programmeFile": "programmes/2022-02-12-programme.pdf"
  },
@@ -1423,10 +1303,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2022-04-02.jpg",
   "programmeFile": "programmes/2022-04-02-programme.pdf"
@@ -1466,10 +1342,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2022-07-15.jpg",
   "programmeFile": "programmes/2022-07-15-programme.pdf"
  },
@@ -1501,10 +1373,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2022-11-12.jpg",
   "programmeFile": "programmes/2022-11-12-programme.pdf"
@@ -1574,10 +1442,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2022-12-03.jpg",
   "programmeFile": "programmes/2022-12-03-programme.pdf"
  },
@@ -1616,10 +1480,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2023-03-18.jpg",
   "programmeFile": "programmes/2023-03-18-programme.pdf"
  },
@@ -1645,10 +1505,6 @@
     "note": "Eliza Lucyna Masewicz, Katie Macdonald, James Beddoe, Hector Bloggs, Twm Tegid Brunton; Hesperos (choir)",
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2023-04-15.jpg",
   "programmeFile": "programmes/2023-04-15-programme.pdf"
@@ -1688,10 +1544,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2023-07-08.jpg",
   "programmeFile": "programmes/2023-07-08-programme.pdf"
  },
@@ -1729,10 +1581,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1131,
-   1600
   ],
   "posterFile": "posters/2023-11-11.jpg",
   "programmeFile": "programmes/2023-11-11-programme.pdf"
@@ -1826,10 +1674,6 @@
     "note": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2023-12-01.jpg",
   "programmeFile": "programmes/2023-12-01-programme.pdf"
  },
@@ -1862,10 +1706,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2024-03-24.jpg",
   "programmeFile": "programmes/2024-03-24-programme.pdf"
  },
@@ -1880,51 +1720,47 @@
   "venue": "St Gabriel's, Pimlico",
   "conductors": "Thomas Payne",
   "soloists": "Presenter: Louis",
-  "programme": "1: John Williams (Superman (March))\n2: John Williams (Jurassic Park (theme))\n3: Aram Khachaturian (Adagio from Spartacus)\n4: John Williams (Star Wars: Princess Leia's Theme)\n5: John Williams (Star Wars: Main Title)\n6: (arr.) (Disney Dazzle (medley))",
+  "programme": "John Williams: Superman (March)\nJohn Williams: Jurassic Park (theme)\nAram Khachaturian: Adagio from Spartacus (conducted by Philip Keller)\nJohn Williams: Star Wars: Princess Leia's Theme\nJohn Williams: Star Wars: Main Title (Louis conducts the end)\nDisney Dazzle (medley) (with Pimlico schoolchildren, cond. James Day; at the SouthWest Festival outdoor set afterwards, St George's Square)",
   "notes": "",
   "posterSource": "2024-40-childrens-concert-film-music-poster.pdf",
   "programmeSource": "",
   "pieces": [
    {
     "half": null,
-    "composer": "1",
-    "work": "John Williams",
-    "note": "Superman (March)"
+    "composer": "John Williams",
+    "work": "Superman (March)",
+    "note": null
    },
    {
     "half": null,
-    "composer": "2",
-    "work": "John Williams",
-    "note": "Jurassic Park (theme)"
+    "composer": "John Williams",
+    "work": "Jurassic Park (theme)",
+    "note": null
    },
    {
     "half": null,
-    "composer": "3",
-    "work": "Aram Khachaturian",
-    "note": "Adagio from Spartacus"
+    "composer": "Aram Khachaturian",
+    "work": "Adagio from Spartacus",
+    "note": "conducted by Philip Keller"
    },
    {
     "half": null,
-    "composer": "4",
-    "work": "John Williams",
-    "note": "Star Wars: Princess Leia's Theme"
+    "composer": "John Williams",
+    "work": "Star Wars: Princess Leia's Theme",
+    "note": null
    },
    {
     "half": null,
-    "composer": "5",
-    "work": "John Williams",
-    "note": "Star Wars: Main Title"
+    "composer": "John Williams",
+    "work": "Star Wars: Main Title",
+    "note": "Louis conducts the end"
    },
    {
     "half": null,
-    "composer": "6",
-    "work": "(arr.)",
-    "note": "Disney Dazzle (medley)"
+    "composer": "(arr.)",
+    "work": "Disney Dazzle (medley)",
+    "note": "with Pimlico schoolchildren, cond. James Day; at the SouthWest Festival outdoor set afterwards, St George's Square"
    }
-  ],
-  "posterSize": [
-   1134,
-   1600
   ],
   "posterFile": "posters/2024-07-06.jpg"
  },
@@ -1999,10 +1835,6 @@
     "half": 2
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2024-07-14.jpg",
   "programmeFile": "programmes/2024-07-14-programme.pdf"
  },
@@ -2046,10 +1878,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2024-11-16.jpg",
   "programmeFile": "programmes/2024-11-16-programme.pdf"
@@ -2137,10 +1965,6 @@
     "note": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2024-12-07.jpg",
   "programmeFile": "programmes/2024-12-07-programme.pdf"
  },
@@ -2203,10 +2027,6 @@
     "half": 2
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2025-02-08.jpg",
   "programmeFile": "programmes/2025-02-08-programme.pdf"
  },
@@ -2245,10 +2065,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2025-04-12.jpg",
   "programmeFile": "programmes/2025-04-12-programme.pdf"
  },
@@ -2263,45 +2079,41 @@
   "venue": "St Gabriel's, Pimlico",
   "conductors": "Thomas Payne",
   "soloists": "Presenter: Jasmine",
-  "programme": "1: Ben Morales Frost (Ignition)\n2: Edvard Grieg (Peer Gynt: Morning Mood)\n3: Edvard Grieg (Peer Gynt: In the Hall of the Mountain King)\n4: Siobhan Connellan (Lux Brumalis (Winter's Light))\n5: (arr.) (Disney Dazzle (8 Disney songs))",
+  "programme": "Ben Morales Frost: Ignition (world première, LCO commission)\nEdvard Grieg: Peer Gynt: Morning Mood\nEdvard Grieg: Peer Gynt: In the Hall of the Mountain King\nSiobhan Connellan: Lux Brumalis (Winter's Light)\nDisney Dazzle (8 Disney songs)",
   "notes": "",
   "posterSource": "2025-46-childrens-concert-poster.pdf",
   "programmeSource": "",
   "pieces": [
    {
     "half": null,
-    "composer": "1",
-    "work": "Ben Morales Frost",
-    "note": "Ignition"
+    "composer": "Ben Morales Frost",
+    "work": "Ignition",
+    "note": "world première, LCO commission"
    },
    {
     "half": null,
-    "composer": "2",
-    "work": "Edvard Grieg",
-    "note": "Peer Gynt: Morning Mood"
+    "composer": "Edvard Grieg",
+    "work": "Peer Gynt: Morning Mood",
+    "note": null
    },
    {
     "half": null,
-    "composer": "3",
-    "work": "Edvard Grieg",
-    "note": "Peer Gynt: In the Hall of the Mountain King"
+    "composer": "Edvard Grieg",
+    "work": "Peer Gynt: In the Hall of the Mountain King",
+    "note": null
    },
    {
     "half": null,
-    "composer": "4",
-    "work": "Siobhan Connellan",
-    "note": "Lux Brumalis (Winter's Light)"
+    "composer": "Siobhan Connellan",
+    "work": "Lux Brumalis (Winter's Light)",
+    "note": null
    },
    {
     "half": null,
-    "composer": "5",
-    "work": "(arr.)",
-    "note": "Disney Dazzle (8 Disney songs)"
+    "composer": "(arr.)",
+    "work": "Disney Dazzle (8 Disney songs)",
+    "note": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2025-05-31.jpg"
  },
@@ -2340,10 +2152,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2025-07-05.jpg",
   "programmeFile": "programmes/2025-07-05-programme.pdf"
  },
@@ -2375,10 +2183,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2025-11-08.jpg",
   "programmeFile": "programmes/2025-11-08-programme.pdf"
@@ -2472,10 +2276,6 @@
     "note": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2025-12-06.jpg",
   "programmeFile": "programmes/2025-12-06-programme.pdf"
  },
@@ -2519,10 +2319,6 @@
     "note": null,
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2026-02-07.jpg",
   "programmeFile": "programmes/2026-02-07-programme.pdf"
@@ -2568,10 +2364,6 @@
     "half": 2
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2026-03-28.jpg",
   "programmeFile": "programmes/2026-03-28-programme.pdf"
  },
@@ -2586,51 +2378,47 @@
   "venue": "St Gabriel's, Pimlico",
   "conductors": "Thomas Payne",
   "soloists": "Presenter: Jasmine",
-  "programme": "1: Ben Morales Frost (Ignition)\n2: Leroy Anderson (The Typewriter)\n3: (trad. / arr.) (Pirate Dance)\n4: Leroy Anderson (The Waltzing Cat)\n5: Leroy Anderson (Horse and Buggy)\n6: (arr.) (Frozen (Disney))",
+  "programme": "Ben Morales Frost: Ignition\nLeroy Anderson: The Typewriter (typewriter: Tony Lucas)\nPirate Dance\nLeroy Anderson: The Waltzing Cat\nLeroy Anderson: Horse and Buggy\nFrozen (Disney)",
   "notes": "",
   "posterSource": "2026-52-pirates-and-princesses-poster.pdf",
   "programmeSource": "",
   "pieces": [
    {
     "half": null,
-    "composer": "1",
-    "work": "Ben Morales Frost",
-    "note": "Ignition"
+    "composer": "Ben Morales Frost",
+    "work": "Ignition",
+    "note": null
    },
    {
     "half": null,
-    "composer": "2",
-    "work": "Leroy Anderson",
-    "note": "The Typewriter"
+    "composer": "Leroy Anderson",
+    "work": "The Typewriter",
+    "note": "typewriter: Tony Lucas"
    },
    {
     "half": null,
-    "composer": "3",
-    "work": "(trad. / arr.)",
-    "note": "Pirate Dance"
+    "composer": "(trad. / arr.)",
+    "work": "Pirate Dance",
+    "note": null
    },
    {
     "half": null,
-    "composer": "4",
-    "work": "Leroy Anderson",
-    "note": "The Waltzing Cat"
+    "composer": "Leroy Anderson",
+    "work": "The Waltzing Cat",
+    "note": null
    },
    {
     "half": null,
-    "composer": "5",
-    "work": "Leroy Anderson",
-    "note": "Horse and Buggy"
+    "composer": "Leroy Anderson",
+    "work": "Horse and Buggy",
+    "note": null
    },
    {
     "half": null,
-    "composer": "6",
-    "work": "(arr.)",
-    "note": "Frozen (Disney)"
+    "composer": "(arr.)",
+    "work": "Frozen (Disney)",
+    "note": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2026-04-18.jpg"
  },
@@ -2669,10 +2457,6 @@
     "half": null
    }
   ],
-  "posterSize": [
-   1132,
-   1600
-  ],
   "posterFile": "posters/2026-07-04.jpg",
   "programmeFile": "programmes/2026-07-04-programme.pdf"
  },
@@ -2698,10 +2482,6 @@
     "note": "The Elysian Singers & Hesperos Choir; soloists not named in listing",
     "half": null
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2026-11-21.jpg",
   "programmeFile": "programmes/2026-11-21-programme.pdf"
@@ -2794,10 +2574,6 @@
     "note": null,
     "half": 2
    }
-  ],
-  "posterSize": [
-   1132,
-   1600
   ],
   "posterFile": "posters/2026-12-11.jpg",
   "programmeFile": "programmes/2026-12-11-programme.pdf"

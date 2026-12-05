@@ -1,53 +1,50 @@
 # LCO website export
 
-Everything needed to give every concert its own page on the LCO Wix site.
+Everything needed to give every concert its own page on the LCO Wix site,
+with linked collections for venues, conductors, composers and pieces.
 
 ## What's here
 
-- `concerts.json` / `concerts.csv`: 56 concerts (55 numbered + the cancelled Mahler 4), newest first in the CSV. No player lists.
-- `pieces.csv`: every piece, one row each (for a later "Pieces" collection or search, optional).
+- `archive.json`: the data for the import, as five linked collections (below). No player lists.
+- `concerts.json` / `concerts.csv` / `pieces.csv`: the same data flat, for checking in a spreadsheet.
 - `posters/`: one web-sized JPG per concert (max 1600 px), named by date.
 - `programmes/`: 46 programme PDFs, named by date.
 - `importConcerts.web.js`: the Wix code that imports everything.
 - `REVIEW.md`: a few points to check before going live.
 
-Rebuild everything from the master spreadsheet with `Scripts/build_website_export.py`.
+Rebuild from the master spreadsheet with `Scripts/build_website_export.py` then `Scripts/build_normalised.py`.
 
-## Why a script and not the CSV import
+## Collections to create in Wix CMS
 
-Wix's CSV import can only link images and documents that are already in the
-Media Manager. So the files go up once by script instead: Wix's own
-`importFile` fetches each poster and PDF from a public URL and stores it on Wix.
+Create them in this order (references need the target collection to exist). Use exactly these field keys.
+Fields not marked are Text. Set every collection's read permission to "Anyone".
 
-## Steps
+**Venues**: `title` (primary), `slug`, `postcode`
 
-1. **Host the files publicly for the import.** Put this folder in a public GitHub
-   repository (e.g. `lco-archive`). Set `BASE` at the top of `importConcerts.web.js` to
-   `https://raw.githubusercontent.com/<owner>/<repo>/main`.
-2. **Create the collection** in Wix CMS, named `Concerts`, with these field keys:
+**Conductors**: `title` (primary), `slug`
 
-   | Field key | Type |
-   |---|---|
-   | title | Text (primary) |
-   | slug | Text |
-   | number | Number |
-   | date | Date and time |
-   | dateLabel | Text |
-   | status | Text (Past / Upcoming / Cancelled) |
-   | venue | Text |
-   | conductors | Text |
-   | soloists | Text |
-   | programme | Text (one piece per line, "Interval" between halves) |
-   | notes | Text |
-   | poster | Image |
-   | programmePdf | Document |
+**Composers**: `title` (primary), `slug`, `surname`
 
-   Set the collection permissions so anyone can read.
-3. **Add the code:** turn on Dev Mode, create `backend/importConcerts.web.js`, paste the file.
-4. **Run it:** use the "Test function" button on `importBatch`. Each run imports 6 concerts;
-   run it again until `remaining` is 0 (about 10 runs). Re-running never duplicates.
-5. **Design the pages:** add a dynamic item page for `Concerts` with URL `/concerts/{slug}`,
-   connect the text fields, the poster image and a "Programme (PDF)" button linked to
-   `programmePdf`. Optionally add a list page sorted by date, newest first.
-6. **Tidy up:** delete the backend file, and make the GitHub repo private or delete it if you like.
-   The files now live on Wix.
+**Concerts**: `title` (primary), `slug`, `number` (Number), `date` (Date and time), `dateLabel`, `status`
+(Past / Upcoming / Cancelled), `soloists`, `programme` (one piece per line, for quick display), `notes`,
+`venueText`, `conductorText`, `poster` (Image), `programmePdf` (Document),
+`venues` (Multiple items reference → Venues), `conductors` (Multiple items reference → Conductors),
+`importDone` (Boolean)
+
+**Pieces**: `title` (primary, the work), `order` (Number), `half` (Number), `note`, `composerText`,
+`concert` (Reference → Concerts), `composer` (Reference → Composers), `conductor` (Reference → Conductors)
+
+## Import
+
+1. Turn on Dev Mode, create `backend/importConcerts.web.js`, paste the file.
+2. Click "Test function" on `importBatch`. The first run creates the 20 venues, 10 conductors and
+   96 composers, then 6 concerts with their pieces. Run again until `remaining` is 0 (about 10 runs).
+   Re-running never duplicates; a concert that failed halfway is cleaned up and redone.
+3. Delete the backend file when done. The files now live on Wix.
+
+## Pages
+
+- Concert page: dynamic item page on Concerts, URL `/concerts/{slug}`. Poster, details, a repeater of
+  Pieces filtered by this concert and sorted by order, and a "Programme (PDF)" button.
+- Optional: conductor and composer pages (`/conductors/{slug}`, `/composers/{slug}`) listing their pieces
+  and concerts, and a concert list page sorted by date, newest first.

@@ -57,16 +57,16 @@ concert,order,half,composer,work,note
 2018-06-09-shostakovich-5,2,,Claude Debussy,Fêtes (from Nocturnes) (arr. Benjamin Picard),
 2018-06-09-shostakovich-5,3,,Claude Debussy,Première Rhapsodie for clarinet and orchestra,
 2018-06-09-shostakovich-5,4,,Dmitri Shostakovich,"Symphony No. 5 in D minor, Op. 47",
-2018-10-20-autumn-concert-with-tenovus-cancer-care,1,,1,Elmer Bernstein,The Big Country (theme)
-2018-10-20-autumn-concert-with-tenovus-cancer-care,2,,2,John Williams,E.T. the Extra-Terrestrial
-2018-10-20-autumn-concert-with-tenovus-cancer-care,3,,3,Ennio Morricone,Gabriel's Oboe (The Mission)
-2018-10-20-autumn-concert-with-tenovus-cancer-care,4,,4,Elmer Bernstein,The Magnificent Seven
-2018-10-20-autumn-concert-with-tenovus-cancer-care,5,,5,Pyotr Ilyich Tchaikovsky,The Nutcracker Suite (selections)
-2018-10-20-autumn-concert-with-tenovus-cancer-care,6,,6,Klaus Badelt / Hans Zimmer,Pirates of the Caribbean
-2018-10-20-autumn-concert-with-tenovus-cancer-care,7,,7,(songs),You've Got a Friend; Make You Feel My Love; Higher and Higher
-2018-10-20-autumn-concert-with-tenovus-cancer-care,8,,8,James Horner,Titanic
-2018-10-20-autumn-concert-with-tenovus-cancer-care,9,,9,ABBA,Mamma Mia
-2018-10-20-autumn-concert-with-tenovus-cancer-care,10,,10,(Tenovus),Sing for Life
+2018-10-20-autumn-concert-with-tenovus-cancer-care,1,,Elmer Bernstein,The Big Country (theme),orchestra only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,2,,John Williams,E.T. the Extra-Terrestrial,orchestra only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,3,,Ennio Morricone,Gabriel's Oboe (The Mission),orchestra only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,4,,Elmer Bernstein,The Magnificent Seven,orchestra only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,5,,Pyotr Ilyich Tchaikovsky,The Nutcracker Suite (selections),orchestra only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,6,,Klaus Badelt and Hans Zimmer,Pirates of the Caribbean,orchestra only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,7,,(songs),You've Got a Friend; Make You Feel My Love; Higher and Higher,Tenovus choir only
+2018-10-20-autumn-concert-with-tenovus-cancer-care,8,,James Horner,Titanic,choir and orchestra
+2018-10-20-autumn-concert-with-tenovus-cancer-care,9,,ABBA,Mamma Mia,choir and orchestra
+2018-10-20-autumn-concert-with-tenovus-cancer-care,10,,(Tenovus),Sing for Life,choir and orchestra
 2019-01-24-5th-anniversary-gala-concert,1,,Ruperto Chapí,El tambor de granaderos (prelude),
 2019-01-24-5th-anniversary-gala-concert,2,,Pyotr Ilyich Tchaikovsky,"Capriccio italien, Op. 45",cond. Philip Keller
 2019-01-24-5th-anniversary-gala-concert,3,,Pyotr Ilyich Tchaikovsky,"Piano Concerto No. 1 in B-flat minor, Op. 23",
@@ -152,12 +152,12 @@ concert,order,half,composer,work,note
 2023-12-01-christmas-concert-2023,12,2,Leroy Anderson,Sleigh Ride,
 2024-03-24-symphonie-fantastique,1,,Lili Boulanger,"Faust et Hélène (cantata, 1913)",
 2024-03-24-symphonie-fantastique,2,,Hector Berlioz,"Symphonie fantastique, Op. 14",
-2024-07-06-children-s-concert-john-williams-film-music,1,,1,John Williams,Superman (March)
-2024-07-06-children-s-concert-john-williams-film-music,2,,2,John Williams,Jurassic Park (theme)
-2024-07-06-children-s-concert-john-williams-film-music,3,,3,Aram Khachaturian,Adagio from Spartacus
-2024-07-06-children-s-concert-john-williams-film-music,4,,4,John Williams,Star Wars: Princess Leia's Theme
-2024-07-06-children-s-concert-john-williams-film-music,5,,5,John Williams,Star Wars: Main Title
-2024-07-06-children-s-concert-john-williams-film-music,6,,6,(arr.),Disney Dazzle (medley)
+2024-07-06-children-s-concert-john-williams-film-music,1,,John Williams,Superman (March),
+2024-07-06-children-s-concert-john-williams-film-music,2,,John Williams,Jurassic Park (theme),
+2024-07-06-children-s-concert-john-williams-film-music,3,,Aram Khachaturian,Adagio from Spartacus,conducted by Philip Keller
+2024-07-06-children-s-concert-john-williams-film-music,4,,John Williams,Star Wars: Princess Leia's Theme,
+2024-07-06-children-s-concert-john-williams-film-music,5,,John Williams,Star Wars: Main Title,Louis conducts the end
+2024-07-06-children-s-concert-john-williams-film-music,6,,(arr.),Disney Dazzle (medley),"with Pimlico schoolchildren, cond. James Day; at the SouthWest Festival outdoor set afterwards, St George's Square"
 2024-07-14-lco-goes-to-hollywood,1,1,Erich Wolfgang Korngold,The Sea Hawk: Suite for Orchestra,
 2024-07-14-lco-goes-to-hollywood,2,1,John Williams,Theme from Jurassic Park,
 2024-07-14-lco-goes-to-hollywood,3,1,William Walton,Spitfire Prelude and Fugue (The First of the Few),
@@ -192,11 +192,11 @@ concert,order,half,composer,work,note
 2025-04-12-visions-from-earth,1,,Richard Strauss,"Also sprach Zarathustra, Op. 30",
 2025-04-12-visions-from-earth,2,,Claude Debussy,Prélude à l'après-midi d'un faune,
 2025-04-12-visions-from-earth,3,,Ottorino Respighi,Pines of Rome (Pini di Roma),
-2025-05-31-children-s-concert,1,,1,Ben Morales Frost,Ignition
-2025-05-31-children-s-concert,2,,2,Edvard Grieg,Peer Gynt: Morning Mood
-2025-05-31-children-s-concert,3,,3,Edvard Grieg,Peer Gynt: In the Hall of the Mountain King
-2025-05-31-children-s-concert,4,,4,Siobhan Connellan,Lux Brumalis (Winter's Light)
-2025-05-31-children-s-concert,5,,5,(arr.),Disney Dazzle (8 Disney songs)
+2025-05-31-children-s-concert,1,,Ben Morales Frost,Ignition,"world première, LCO commission"
+2025-05-31-children-s-concert,2,,Edvard Grieg,Peer Gynt: Morning Mood,
+2025-05-31-children-s-concert,3,,Edvard Grieg,Peer Gynt: In the Hall of the Mountain King,
+2025-05-31-children-s-concert,4,,Siobhan Connellan,Lux Brumalis (Winter's Light),
+2025-05-31-children-s-concert,5,,(arr.),Disney Dazzle (8 Disney songs),
 2025-07-05-rachmaninoff-2,1,,Giovanni Gabrieli,"Canzon in Echo Duodecimi Toni a 10 (Sacrae symphoniae, 1597)",
 2025-07-05-rachmaninoff-2,2,,Dmitri Shostakovich,"Cello Concerto No. 1 in E-flat major, Op. 107",
 2025-07-05-rachmaninoff-2,3,,Sergei Rachmaninoff,"Symphony No. 2 in E minor, Op. 27",
@@ -222,12 +222,12 @@ concert,order,half,composer,work,note
 2026-03-28-elgar-ravel-gershwin,2,1,Maurice Ravel,Piano Concerto in G major,piano: Rustam Khanmurzin
 2026-03-28-elgar-ravel-gershwin,3,2,Anna Clyne,Masquerade,
 2026-03-28-elgar-ravel-gershwin,4,2,George Gershwin,An American in Paris,
-2026-04-18-children-s-concert-pirates-and-princesses,1,,1,Ben Morales Frost,Ignition
-2026-04-18-children-s-concert-pirates-and-princesses,2,,2,Leroy Anderson,The Typewriter
-2026-04-18-children-s-concert-pirates-and-princesses,3,,3,(trad. / arr.),Pirate Dance
-2026-04-18-children-s-concert-pirates-and-princesses,4,,4,Leroy Anderson,The Waltzing Cat
-2026-04-18-children-s-concert-pirates-and-princesses,5,,5,Leroy Anderson,Horse and Buggy
-2026-04-18-children-s-concert-pirates-and-princesses,6,,6,(arr.),Frozen (Disney)
+2026-04-18-children-s-concert-pirates-and-princesses,1,,Ben Morales Frost,Ignition,
+2026-04-18-children-s-concert-pirates-and-princesses,2,,Leroy Anderson,The Typewriter,typewriter: Tony Lucas
+2026-04-18-children-s-concert-pirates-and-princesses,3,,(trad. / arr.),Pirate Dance,
+2026-04-18-children-s-concert-pirates-and-princesses,4,,Leroy Anderson,The Waltzing Cat,
+2026-04-18-children-s-concert-pirates-and-princesses,5,,Leroy Anderson,Horse and Buggy,
+2026-04-18-children-s-concert-pirates-and-princesses,6,,(arr.),Frozen (Disney),
 2026-07-04-from-tragedy-to-triumph,1,,Johannes Brahms,"Tragic Overture, Op. 81",
 2026-07-04-from-tragedy-to-triumph,2,,Jean Sibelius,"Valse triste, Op. 44 No. 1",
 2026-07-04-from-tragedy-to-triumph,3,,Dmitri Shostakovich,"Symphony No. 7 in C major, Op. 60, ""Leningrad""",
